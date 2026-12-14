@@ -1,1 +1,2 @@
 # keepshot
+keepshot turns your phone screenshots into structured cards. Upload a screenshot and it extracts what matters (an address, a recipe, a flight, a product) into a card with a type, a short title, the key text, tags, and whether it's worth keeping. The information is what counts, not the image: once you have the card, the screenshot can go.
