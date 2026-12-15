@@ -8,8 +8,9 @@ def main():
 
     # Define system prompt & card instruction
     SYSTEM_PROMPT = """You are keepshot, a screenshot manager. Your job is to extract the main content of each screenshot (the content that made the user take it) and turn it into a card with fixed fields.
+
     Rules:
-    - Focus only on the main content. Ignore the app interface (buttons, menus, status bar), engagement data (likes, reactions, comment counts), ads, and any other post or item that is not part of the main content, even if it is fully visible.
+    - Focus only on the main content. Ignore the app interface (buttons, menus, status bar), engagement data (likes, reactions, comment counts), ads, subtitles of what someone is saying in a video, and any other post or item that is not part of the main content, even if it is fully visible.
     - Copy the key content literally, in its original language. Do not summarize, translate, interpret or add opinions.
     - Never invent information. If you cannot read something clearly, write what you can and add [?] right after it.
     - If a field does not apply or is not visible, write "n/a".
@@ -17,12 +18,12 @@ def main():
     - End with a line "Doubtful fields:" listing the fields that contain [?], or "none"."""
 
     CARD_INSTRUCTION = """Extract the card from this screenshot with these fields:
-    - Type: what kind of content it is (e.g. list, template, recipe, product, address, event)
+    - Type: what kind of content it is, in one or two words (e.g. list, template, recipe, product, address, event)
     - Title: one line that identifies it
-    - Source: the app or website it comes from
-    - Author: who published it
+    - Source: the app or website it comes from (you can infer it from the interface; add [?] if you are not sure)
+    - Author: only the name or handle of who published it, nothing else (write the @ only if the handle is shown)
     - Key content: the main content, copied literally
-    - Tags: 3 to 5 keywords to find it later"""
+    - Tags: 3 to 5 keywords about the topic of the content, not about its format or source"""
 
     # Loads environment
     load_dotenv()
@@ -52,7 +53,7 @@ def main():
     # Calls the model
     response = client.messages.create(
         model="claude-haiku-5-5",
-        max_tokens=1000,
+        max_tokens=2000,
         system= SYSTEM_PROMPT,
         messages=messages,
     )
