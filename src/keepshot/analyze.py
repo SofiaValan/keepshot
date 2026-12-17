@@ -4,6 +4,7 @@ import anthropic
 import base64
 from pathlib import Path
 import mimetypes
+import json
 
 # Define system prompt & card instruction
 SYSTEM_PROMPT = """You are keepshot, a screenshot manager. Your job is to extract the main content of each screenshot (the content that made the user take it) and turn it into a card with fixed fields.
@@ -16,13 +17,16 @@ Rules:
 - Write the title and the tags in English.
 - End with a line "Doubtful fields:" listing the fields that contain [?], or "none"."""
 
-CARD_INSTRUCTION = """Extract the card from this screenshot with these fields:
-- Type: what kind of content it is, in one or two words (e.g. list, template, recipe, product, address, event)
-- Title: one line that identifies it
-- Source: the app or website it comes from (you can infer it from the interface; add [?] if you are not sure)
-- Author: only the name or handle of who published it, nothing else (write the @ only if the handle is shown)
-- Key content: the main content, copied literally
-- Tags: 3 to 5 keywords about the topic of the content, not about its format or source"""
+CARD_INSTRUCTION = """Extract the card from this screenshot and return it as a JSON object with exactly these keys:
+- "type": what kind of content it is, in one or two words (e.g. list, template, recipe, product, address, event)
+- "title": one line that identifies it
+- "source": the app or website it comes from (you can infer it from the interface; add [?] if you are not sure)
+- "author": only the name or handle of who published it, nothing else (write the @ only if the handle is shown)
+- "key_content": the main content, copied literally
+- "tags": a list of 3 to 5 keywords about the topic of the content, not about its format or source
+- "doubtful_fields": a list with the names of the fields that contain [?], or an empty list
+
+Return only the JSON object, without markdown code fences and with no text before or after it."""
 
 
 def read_screenshot(path):
@@ -58,7 +62,8 @@ def extract_card(client, image_data, media_type):
     # Return only the text block (the response can also include thinking blocks)
     for block in response.content:
         if block.type == "text":
-            return block.text
+            # Transforms the JSON text into a Python dict
+            return json.loads(block.text)
 
 def main():
     # Loads environment
@@ -72,5 +77,5 @@ def main():
     image_data, media_type = read_screenshot(image_path)
     card = extract_card(client, image_data, media_type)
 
-    # Print the response
-    print(card)
+    # Print the response with clear JSON format
+    print(json.dumps(card, indent=2, ensure_ascii=False))
