@@ -1,10 +1,11 @@
 # Load libraries
-from dotenv import load_dotenv
-import anthropic
 import base64
-from pathlib import Path
-import mimetypes
 import json
+import mimetypes
+from pathlib import Path
+
+from dotenv import load_dotenv
+from litellm import completion
 
 # Define system prompt & card instruction
 SYSTEM_PROMPT = """You are keepshot, a screenshot manager. Your job is to extract the main content of each screenshot (the content that made the user take it) and turn it into a card with fixed fields.
@@ -36,46 +37,44 @@ def read_screenshot(path):
     return image_data, media_type
 
 
-def extract_card(client, image_data, media_type):
-    """Send a screenshot to Claude and return the card as text."""
-    # Message definition
+def extract_card(model, image_data, media_type):
+    """Send a screenshot to the chosen model and return the card as a dict."""
+    # Message definition (OpenAI format, which LiteLLM translates for each provider)
     messages = [
+        {"role": "system", "content": SYSTEM_PROMPT},
         {
             "role": "user",
             "content": [
                 {
-                    "type": "image",
-                    "source": {"type": "base64", "media_type": media_type, "data": image_data},
+                    "type": "image_url",
+                    "image_url": {"url": f"data:{media_type};base64,{image_data}"},
                 },
                 {"type": "text", "text": CARD_INSTRUCTION},
             ],
-        }
+        },
     ]
 
     # Calls the model
-    response = client.messages.create(
-        model="claude-haiku-5-5",
+    response = completion(
+        model=model,
         max_tokens=2000,
-        system=SYSTEM_PROMPT,
         messages=messages,
     )
-    # Return only the text block (the response can also include thinking blocks)
-    for block in response.content:
-        if block.type == "text":
-            # Transforms the JSON text into a Python dict
-            return json.loads(block.text)
+
+    # Transforms the JSON text into a Python dict
+    return json.loads(response.choices[0].message.content)
 
 def main():
     # Loads environment
     load_dotenv()
 
-    # Creates the client and saves it to use it later
-    client = anthropic.Anthropic()
+    # Chooses the model (LiteLLM format: provider/model)
+    model = "gemini/gemini-3.8-flash"
 
     # Read the screenshot and extract its card
     image_path = Path("local_samples/accelerators.jpg")
     image_data, media_type = read_screenshot(image_path)
-    card = extract_card(client, image_data, media_type)
+    card = extract_card(model, image_data, media_type)
 
-    # Print the response with clear JSON format
+    # Print the card as readable JSON
     print(json.dumps(card, indent=2, ensure_ascii=False))
