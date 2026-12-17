@@ -6,6 +6,42 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 from litellm import completion
+from pydantic import BaseModel, field_validator
+
+# Allowed card types (single source for the prompt and the validation)
+CARD_TYPES = [
+    "list",
+    "content_template",
+    "profile",
+    "product",
+    "event",
+    "ai_prompt",
+    "book",
+    "article",
+    "podcast",
+    "other",
+]
+
+# Pydantic checks every field and its type. BaseModel is herigated from Pydantic
+class ScreenshotCard(BaseModel):
+    type: str
+    title: str
+    source: str
+    author: str
+    key_content: str
+    tags: list[str]
+    doubtful_fields: list[str]
+
+    # This is the field Pydantic has to validate
+    @field_validator("type")
+    @classmethod
+
+    # Define a function to check the value type is on the list. If not, return the error
+    def type_must_be_known(cls, value):
+        if value not in CARD_TYPES:
+            raise ValueError(f"unknown type '{value}', expected one of {CARD_TYPES}")
+        return value
+
 
 # Define system prompt & card instruction
 SYSTEM_PROMPT = """You are keepshot, a screenshot manager. Your job is to extract the main content of each screenshot (the content that made the user take it) and turn it into a card with fixed fields.
@@ -18,8 +54,8 @@ Rules:
 - Write the title and the tags in English.
 - End with a line "Doubtful fields:" listing the fields that contain [?], or "none"."""
 
-CARD_INSTRUCTION = """Extract the card from this screenshot and return it as a JSON object with exactly these keys:
-- "type": what kind of content it is, in one or two words (e.g. list, template, recipe, product, address, event)
+CARD_INSTRUCTION = f"""Extract the card from this screenshot and return it as a JSON object with exactly these keys:
+- "type": what kind of content it is, one of: {", ".join(CARD_TYPES)}. Use "other" if none fits
 - "title": one line that identifies it
 - "source": the app or website it comes from (you can infer it from the interface; add [?] if you are not sure)
 - "author": only the name or handle of who published it, nothing else (write the @ only if the handle is shown)
@@ -61,8 +97,8 @@ def extract_card(model, image_data, media_type):
         messages=messages,
     )
 
-    # Transforms the JSON text into a Python dict
-    return json.loads(response.choices[0].message.content)
+     # Validates the JSON text against the card shape and returns a ScreenshotCard
+    return ScreenshotCard.model_validate_json(response.choices[0].message.content)
 
 def main():
     # Loads environment
@@ -72,9 +108,9 @@ def main():
     model = "gemini/gemini-3.8-flash"
 
     # Read the screenshot and extract its card
-    image_path = Path("local_samples/accelerators.jpg")
+    image_path = Path("local_samples/post_format.png")
     image_data, media_type = read_screenshot(image_path)
     card = extract_card(model, image_data, media_type)
 
     # Print the card as readable JSON
-    print(json.dumps(card, indent=2, ensure_ascii=False))
+    print(json.dumps(card.model_dump(), indent=2, ensure_ascii=False))

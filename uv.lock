@@ -903,6 +903,7 @@ source = { editable = "." }
 dependencies = [
     { name = "anthropic" },
     { name = "litellm" },
+    { name = "pydantic" },
     { name = "python-dotenv" },
 ]
 
@@ -910,6 +911,7 @@ dependencies = [
 requires-dist = [
     { name = "anthropic", specifier = ">=2.21.0" },
     { name = "litellm", specifier = ">=1.114.0" },
+    { name = "pydantic", specifier = ">=2.14.4" },
     { name = "python-dotenv", specifier = ">=1.2.4" },
 ]
 
