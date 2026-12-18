@@ -5,8 +5,8 @@ import mimetypes
 from pathlib import Path
 
 from dotenv import load_dotenv
-from litellm import completion
-from pydantic import BaseModel, field_validator
+from litellm import completion, AuthenticationError, NotFoundError, RateLimitError, APIConnectionError
+from pydantic import BaseModel, field_validator, ValidationError
 
 # Allowed card types (single source for the prompt and the validation)
 CARD_TYPES = [
@@ -105,12 +105,27 @@ def main():
     load_dotenv()
 
     # Chooses the model (LiteLLM format: provider/model)
-    model = "gemini/gemini-3.8-flash"
+    model = "gemini/modelo-que-no-existe"
 
     # Read the screenshot and extract its card
     image_path = Path("local_samples/post_format.png")
-    image_data, media_type = read_screenshot(image_path)
-    card = extract_card(model, image_data, media_type)
 
-    # Print the card as readable JSON
-    print(json.dumps(card.model_dump(), indent=2, ensure_ascii=False))
+    try:
+        image_data, media_type = read_screenshot(image_path)
+        card = extract_card(model, image_data, media_type)
+        # Print the card as readable JSON
+        print(json.dumps(card.model_dump(), indent=2, ensure_ascii=False))
+
+    except FileNotFoundError as e:
+    # qué hacer si falla con ese error
+        print(f"The path is not correct or doesn't exist: {e}")
+    except AuthenticationError as e:
+        print(f"Wrong API key: {e}")
+    except NotFoundError as e:
+        print(f"Model not found: {e}")
+    except RateLimitError as e:
+        print(f"Too many requests, try again later: {e}")
+    except APIConnectionError as e:
+        print(f"Could not connect to the API: {e}")
+    except ValidationError as e:
+        print(f"The card doesn't match the expected format: {e}")
