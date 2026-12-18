@@ -68,6 +68,7 @@ Return only the JSON object, without markdown code fences and with no text befor
 
 def read_screenshot(path):
     """Read a screenshot and return it as base64 text with its media type."""
+    path = Path(path)
     image_data = base64.standard_b64encode(path.read_bytes()).decode("utf-8")
     media_type, _ = mimetypes.guess_type(path)
     return image_data, media_type
@@ -105,7 +106,7 @@ def main():
     load_dotenv()
 
     # Chooses the model (LiteLLM format: provider/model)
-    model = "gemini/modelo-que-no-existe"
+    model = "gemini/gemini-3.8-flash"
 
     # Read the screenshot and extract its card
     image_path = Path("local_samples/post_format.png")
