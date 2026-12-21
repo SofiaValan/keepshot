@@ -9,18 +9,7 @@ from litellm import completion, AuthenticationError, NotFoundError, RateLimitErr
 from pydantic import BaseModel, field_validator, ValidationError
 
 # Allowed card types (single source for the prompt and the validation)
-CARD_TYPES = [
-    "list",
-    "content_template",
-    "profile",
-    "product",
-    "event",
-    "ai_prompt",
-    "book",
-    "article",
-    "podcast",
-    "other",
-]
+CARD_TYPES = ["list", "content_template", "profile", "product", "event", "ai_prompt", "book", "article", "podcast", "tool", "opportunity", "other"]
 
 # Pydantic checks every field and its type. BaseModel is herigated from Pydantic
 class ScreenshotCard(BaseModel):
@@ -109,7 +98,7 @@ def main():
     model = "gemini/gemini-3.8-flash"
 
     # Read the screenshot and extract its card
-    image_path = Path("local_samples/post_format.png")
+    image_path = Path(image_path = Path("eval/screenshots/captura_37.png"))
 
     try:
         image_data, media_type = read_screenshot(image_path)
