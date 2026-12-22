@@ -24,7 +24,7 @@ def main():
         # Inputs, in the same order as analyze_screenshot's arguments
         inputs=[
             # Uploaded image, saved as PNG; the function receives its path
-            gr.Image(type="filepath", format="png", label="Screenshot"),
+            gr.Image(type="filepath", format="png", label="Screenshot", height=400),
             # Model selector; the first model is selected by default
             gr.Dropdown(choices=MODELS, value=MODELS[0], label="Model"),
         ],
