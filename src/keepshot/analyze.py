@@ -11,7 +11,20 @@ from litellm import completion, AuthenticationError, NotFoundError, RateLimitErr
 from pydantic import BaseModel, field_validator, ValidationError
 
 # Allowed card types (single source for the prompt and the validation)
-CARD_TYPES = ["list", "content_template", "profile", "product", "event", "ai_prompt", "book", "article", "podcast", "tool", "opportunity", "other"]
+CARD_TYPES = {
+    "list": "several separate items you could look up one by one by their name (books, accelerators, startups, hackathons, questions to pick from)",
+    "content_template": "a text or structure to copy and reuse, usually with blanks to fill in (post formats, message templates)",
+    "profile": "the profile of a person or a company",
+    "product": "something for sale (clothes, cosmetics, objects), on a shop page or in a post",
+    "event": "a single event with a date and a place",
+    "ai_prompt": "a text meant to be pasted into an AI",
+    "book": "a single book",
+    "article": "a post, comment or text that explains one idea, story or set of steps, including social media posts and papers",
+    "podcast": "a single podcast episode",
+    "tool": "a ready-to-use tool, kit or system (a repo, a Notion template, a pack of agents for an AI, an app)",
+    "opportunity": "a single call you can apply to (call for papers, grant, fellowship, volunteering); a list of several opportunities is a list",
+    "other": "anything that does not fit the types above",
+}
 
 # Known errors and the message shown to the user for each one
 ERROR_MESSAGES = {
@@ -52,20 +65,19 @@ Rules:
 - Copy the key content literally, in its original language. Do not summarize, translate, interpret or add opinions.
 - Never invent information. If you cannot read something clearly, write what you can and add [?] right after it.
 - If a field does not apply or is not visible, write "n/a".
-- Write the title and the tags in English.
-- End with a line "Doubtful fields:" listing the fields that contain [?], or "none"."""
+- Write the title and the tags in English."""
 
 CARD_INSTRUCTION = f"""Extract the card from this screenshot and return it as a JSON object with exactly these keys:
-- "type": what kind of content it is, one of: {", ".join(CARD_TYPES)}. Use "other" if none fits
+- "type": what kind of content it is, one of:
+{chr(10).join(f'  - {name}: {definition}' for name, definition in CARD_TYPES.items())}
 - "title": one line that identifies it
-- "source": the app or website it comes from (you can infer it from the interface; add [?] if you are not sure)
+- "source": the app or website where it was seen, written as its name, not its domain (for example "Notion", not "app.notion.com"). The user saves screenshots from Instagram, LinkedIn, Substack, Notion, Google, Amazon and shop websites, never from Threads or TikTok. You can infer it from the interface; add [?] if you are not sure. If it cannot be known, write "n/a" and do not guess a brand
 - "author": only the name or handle of who published it, nothing else (write the @ only if the handle is shown)
 - "key_content": the main content, copied literally
 - "tags": a list of 3 to 5 keywords about the topic of the content, not about its format or source
 - "doubtful_fields": a list with the names of the fields that contain [?], or an empty list
 
 Return only the JSON object, without markdown code fences and with no text before or after it."""
-
 
 def read_screenshot(path):
     """Read a screenshot, convert it to JPEG (much lighter than PNG) and return it as base64 text with its media type."""
@@ -102,7 +114,11 @@ def extract_card(model, image_data, media_type):
         messages=messages,
     )
 
-     # Validates the JSON text against the card shape and returns a ScreenshotCard
+    # Keeps only the JSON object, in case the model adds text before or after it
+    text = response.choices[0].message.content
+    json_text = text[text.find("{"): text.rfind("}") + 1]
+
+    # Validates the JSON text against the card shape and returns a ScreenshotCard
     return ScreenshotCard.model_validate_json(response.choices[0].message.content)
 
 def screenshot_to_card(path, model):
