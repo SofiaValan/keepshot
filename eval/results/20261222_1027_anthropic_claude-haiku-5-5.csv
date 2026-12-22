@@ -1,0 +1,53 @@
+filename,type,source,author,description,notes,pred_type,pred_title,pred_source,pred_author,pred_key_content,pred_tags,pred_doubtful_fields,error,ok_type,ok_source,ok_author
+captura_01.jpg,other,n/a,n/a,Cartel de perro perdido de la calle,,other,"Lost dog flyer: Channell, Belgian Malinois",n/a,n/a,"SE HA PERDIDO MI PERRA
+SE LLAMA CHANNELL
+Raza: Pastor Belga Malinois
+Color: Marrón con máscara negra
+Tamaño: Mediano-Grande
+Rasgos: Orejas grandes y erguidas
+Si la has visto o tienes alguna información, por favor, contacta conmigo.
+LLAMA AL 667 982 613","['lost dog', 'missing pet', 'Belgian Malinois', 'pet recovery']",[],,1,1,1
+captura_02.jpg,other,n/a,n/a,Comparación TUR vs Octopus en Claude,,other,"Octopus vs TUR 2 electricity bill comparison (56 days, 1,578 kWh)",AI chat app [?],n/a,"Aquí tienes la factura de Octopus línea a línea frente a lo que habrías pagado con la TUR 2 por el mismo consumo (56 días, 1.578 kWh):
+
+Concepto | Octopus | TUR 2 | Diferencia
+Término fijo | 21,47 € | 15,04 € | -6,43 €
+· peajes fijos (regulados) | 10,83 € | 10,83 € | 0
+· lo que se queda la compañía | 10,64 € | 4,21 € | -6,43 €
+Término variable | 121,51 € | 79,58 € | -41,93 €
+· peaje variable (regulado) | 20,79 € | 20,79 € | 0
+· energía + margen | 100,72 € (0,064 €/kWh) | 58,79 € (0,037 €/kWh) | -41,93 €
+Alquiler contador + tasas | 1,54 € | 1,54 € | 0
+Impuesto hidrocarburos | 3,69 € | 3,69 € | 0
+IVA 21% | 31,12 € | 20,97 € | -10,15 €
+Total | 179,33 € | ~120,82 € | -58,51 €
+
+Dónde está la diferencia:
+• El 72% del ahorro está en el precio del gas en sí. Octopus te cobra la energía con su margen a 0,064 €/kWh, y en la TUR sale a unos 0,037 €/kWh. Es casi el doble, y como multiplica todo tu consumo, es lo que más pesa.","['electricity bill', 'energy tariff comparison', 'Octopus Energy', 'TUR 2', 'gas price']",['source'],,1,0,1
+captura_03.png,ai_prompt,Instagram,n/a,7 prompts para monetizar tus skills,,list,Seven AI prompts to find hidden skills and side income,Instagram [?],n/a,"I gave it my background and ran these 7 prompts:
+
+1. Find my hidden skills
+""Based on my career history below, identify the 10 most valuable skills I am underestimating. Explain why they are valuable, who would pay for them, and how AI could help me use them.""
+
+2. Find income options
+""Based on my experience, suggest 10 realistic ways I could earn extra income on the side. Include startup cost, time commitment, difficulty, and earning potential for each.""
+
+3. Monetise my experience
+""Act as a business strategist. Based on my work history, identify services, consulting offers, digital products, or freelance work I could create using skills I already have.""
+
+4. Find my highest leverage move
+""If you had to help me increase my income as fast as possible using only my current skills, what would you focus on first and why?""
+
+5. Show me what pays more
+""Based on my experience, identify roles, industries, or opportunities that would pay significantly more than my current position, and explain what makes me qualified.""
+
+6. Build a low time side project
+""Using my skills and background, suggest 5 AI assisted services I could offer that take less than 5 hours a week to start.""
+
+7. Build my 90 day plan
+""If my goal was more financial security over the next 90 days, build a step by step plan based on my background, schedule, and experience.""
+
+The point is not that AI hands you money. It reads your own history back to you without the blind spots, and shows you options you already have.
+
+(follow [?]
+
+Save th[?]","['AI prompts', 'career development', 'side income', 'skills', 'financial planning']","['source', 'key_content']",,0,1,1
