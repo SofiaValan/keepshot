@@ -3,7 +3,9 @@ import base64
 import json
 import mimetypes
 from pathlib import Path
+from io import BytesIO
 
+from PIL import Image
 from dotenv import load_dotenv
 from litellm import completion, AuthenticationError, NotFoundError, RateLimitError, APIConnectionError
 from pydantic import BaseModel, field_validator, ValidationError
@@ -66,11 +68,14 @@ Return only the JSON object, without markdown code fences and with no text befor
 
 
 def read_screenshot(path):
-    """Read a screenshot and return it as base64 text with its media type."""
+    """Read a screenshot, convert it to JPEG (much lighter than PNG) and return it as base64 text with its media type."""
+
     path = Path(path)
-    image_data = base64.standard_b64encode(path.read_bytes()).decode("utf-8")
-    media_type, _ = mimetypes.guess_type(path)
-    return image_data, media_type
+    image = Image.open(path).convert("RGB")
+    buffer = BytesIO()
+    image.save(buffer, format="JPEG", quality=90)
+    image_data = base64.standard_b64encode(buffer.getvalue()).decode("utf-8")
+    return image_data, "image/jpeg"
 
 
 def extract_card(model, image_data, media_type):
@@ -93,7 +98,7 @@ def extract_card(model, image_data, media_type):
     # Calls the model
     response = completion(
         model=model,
-        max_tokens=2000,
+        max_tokens=4000,
         messages=messages,
     )
 

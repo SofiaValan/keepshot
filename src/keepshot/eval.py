@@ -3,6 +3,7 @@
 import csv
 from pathlib import Path
 import pandas as pd
+from datetime import datetime
 
 from keepshot.analyze import read_screenshot, extract_card, screenshot_to_card
 
@@ -12,6 +13,9 @@ SCREENSHOTS_DIR = Path("eval/screenshots")
 
 # Model to evaluate (LiteLLM format: provider/model)
 MODEL = "anthropic/claude-haiku-5-5"
+
+# Path to store the results from the eval
+RESULTS_DIR = Path("eval/results")
 
 def load_labels(path):
     """Reads labels.csv into a DataFrame, one row per screenshot."""
@@ -36,8 +40,43 @@ def run_eval(labels, model):
                         "error": error})
     return pd.DataFrame(results)
 
+def normalize(text):
+    """Makes two answers comparable: lowercase, no @, no [?], no spaces at the ends."""
+    return str(text).lower().replace("@", "").replace("[?]", "").strip()
+
+def matches(label, prediction):
+    """True if the prediction matches the label or any of its alternatives (separated by |)."""
+    options = [normalize(option) for option in str(label).split("|")]
+    return normalize(prediction) in options
+
+def score(labels, results):
+    """Joins my labels with the predictions and marks each field as correct (1) or not (0)."""
+    df = labels.merge(results, on="filename")
+    df["ok_type"] = (df["type"] == df["pred_type"]).astype(int)
+    for field in ["source", "author"]:
+        df[f"ok_{field}"] = df.apply(lambda row: matches(row[field], row[f"pred_{field}"]), axis=1).astype(int)
+    return df
+
+def summarize(scored):
+    """Prints the accuracy of each field, overall and by type."""
+    ok_columns = ["ok_type", "ok_source", "ok_author"]
+    print("\nOverall accuracy:")
+    print(scored[ok_columns].mean().round(2))
+    print("\nAccuracy by type:")
+    by_type = scored.groupby("type")[ok_columns].mean().round(2)
+    by_type["n"] = scored.groupby("type").size()
+    print(by_type)
+
 def main():
     labels = load_labels(LABELS_PATH)
     print(f"In total, there are {len(labels)} screenshots")
-    results = run_eval(labels.head(3), MODEL)
-    print(results.head())
+    results = run_eval(labels, MODEL)
+    scored = score(labels, results)
+    print(scored[["filename", "type", "pred_type", "ok_type", "ok_source", "ok_author"]])
+
+    # Creates the path if it doesn't exist
+    RESULTS_DIR.mkdir(exist_ok=True)
+    # Store the results dataframe in a CSV
+    scored.to_csv(RESULTS_DIR / f"{datetime.now():%Y%m%d_%H%M}_{MODEL.replace('/', '_')}.csv", index=False)
+
+    summarize(scored)
