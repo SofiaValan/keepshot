@@ -2,29 +2,15 @@ import gradio as gr
 from litellm import AuthenticationError, NotFoundError, RateLimitError, APIConnectionError
 from pydantic import ValidationError
 
-from keepshot.analyze import read_screenshot, extract_card
+from keepshot.analyze import read_screenshot, extract_card, screenshot_to_card, ERROR_MESSAGES
 
 
 def analyze_screenshot(image_path, model):
     """Turns a screenshot into a card. Errors are shown on screen."""
-    if image_path is None:
-        raise gr.Error("Upload a screenshot first")
     try:
-        image_data, media_type = read_screenshot(image_path)
-        card = extract_card(model, image_data, media_type)
-        return card.model_dump()
-    except FileNotFoundError as e:
-        raise gr.Error(f"The path is not correct or doesn't exist: {e}")
-    except AuthenticationError as e:
-        raise gr.Error(f"Wrong API key: {e}")
-    except NotFoundError as e:
-        raise gr.Error(f"Model not found: {e}")
-    except RateLimitError as e:
-        raise gr.Error(f"Too many requests, try again later: {e}")
-    except APIConnectionError as e:
-        raise gr.Error(f"Could not connect to the API: {e}")
-    except ValidationError as e:
-        raise gr.Error(f"The card doesn't match the expected format: {e}")
+        return screenshot_to_card(image_path, model)
+    except tuple(ERROR_MESSAGES) as e:
+        raise gr.Error(error_message(e))
 
 # Models offered in the selector (LiteLLM format: provider/model)
 MODELS = ["anthropic/claude-haiku-5-5", "gemini/gemini-3.8-flash"]

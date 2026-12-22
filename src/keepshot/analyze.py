@@ -1,4 +1,4 @@
-# Load libraries
+# Import libraries
 import base64
 import json
 import mimetypes
@@ -10,6 +10,16 @@ from pydantic import BaseModel, field_validator, ValidationError
 
 # Allowed card types (single source for the prompt and the validation)
 CARD_TYPES = ["list", "content_template", "profile", "product", "event", "ai_prompt", "book", "article", "podcast", "tool", "opportunity", "other"]
+
+# Known errors and the message shown to the user for each one
+ERROR_MESSAGES = {
+    FileNotFoundError: "The path is not correct or doesn't exist",
+    AuthenticationError: "Wrong API key",
+    NotFoundError: "Model not found",
+    RateLimitError: "Too many requests, try again later",
+    APIConnectionError: "Could not connect to the API",
+    ValidationError: "The card doesn't match the expected format",
+}
 
 # Pydantic checks every field and its type. BaseModel is herigated from Pydantic
 class ScreenshotCard(BaseModel):
@@ -90,6 +100,19 @@ def extract_card(model, image_data, media_type):
      # Validates the JSON text against the card shape and returns a ScreenshotCard
     return ScreenshotCard.model_validate_json(response.choices[0].message.content)
 
+def screenshot_to_card(path, model):
+    """Reads a screenshot and returns its card as a dict."""
+    image_data, media_type = read_screenshot(path)
+    card = extract_card(model, image_data, media_type)
+    return card.model_dump()
+
+def error_message(e):
+    """Turns a known error into a short message for the user."""
+    for error_type, message in ERROR_MESSAGES.items():
+        if isinstance(e, error_type):
+            return f"{message}: {e}"
+    return str(e)
+
 def main():
     # Loads environment
     load_dotenv()
@@ -98,24 +121,13 @@ def main():
     model = "gemini/gemini-3.8-flash"
 
     # Read the screenshot and extract its card
-    image_path = Path(image_path = Path("eval/screenshots/captura_37.png"))
+    image_path = Path("eval/screenshots/captura_37.png")
 
     try:
-        image_data, media_type = read_screenshot(image_path)
-        card = extract_card(model, image_data, media_type)
+        card = screenshot_to_card(image_path, model)
         # Print the card as readable JSON
-        print(json.dumps(card.model_dump(), indent=2, ensure_ascii=False))
+        print(json.dumps(card, indent=2, ensure_ascii=False))
 
-    except FileNotFoundError as e:
-    # qué hacer si falla con ese error
-        print(f"The path is not correct or doesn't exist: {e}")
-    except AuthenticationError as e:
-        print(f"Wrong API key: {e}")
-    except NotFoundError as e:
-        print(f"Model not found: {e}")
-    except RateLimitError as e:
-        print(f"Too many requests, try again later: {e}")
-    except APIConnectionError as e:
-        print(f"Could not connect to the API: {e}")
-    except ValidationError as e:
-        print(f"The card doesn't match the expected format: {e}")
+    except tuple(ERROR_MESSAGES) as e:
+        # qué hacer si falla con ese error
+        print(error_message(e))
