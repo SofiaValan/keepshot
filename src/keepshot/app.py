@@ -2,13 +2,14 @@ import gradio as gr
 from litellm import AuthenticationError, NotFoundError, RateLimitError, APIConnectionError
 from pydantic import ValidationError
 
-from keepshot.analyze import read_screenshot, extract_card, screenshot_to_card, ERROR_MESSAGES
+from keepshot.analyze import read_screenshot, extract_card, screenshot_to_card, ERROR_MESSAGES, error_message
 
 
 def analyze_screenshot(image_path, model):
     """Turns a screenshot into a card. Errors are shown on screen."""
     try:
-        return screenshot_to_card(image_path, model)
+        card, _ = screenshot_to_card(image_path, model)
+        return card
     except tuple(ERROR_MESSAGES) as e:
         raise gr.Error(error_message(e))
 

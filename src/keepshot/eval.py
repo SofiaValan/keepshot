@@ -12,7 +12,7 @@ LABELS_PATH = Path("eval/labels.csv")
 SCREENSHOTS_DIR = Path("eval/screenshots")
 
 # Model to evaluate (LiteLLM format: provider/model)
-MODEL = "anthropic/claude-haiku-5-5"
+MODEL = "gemini/gemini-3.8-flash"
 
 # Path to store the results from the eval
 RESULTS_DIR = Path("eval/results")
@@ -28,15 +28,16 @@ def run_eval(labels, model):
     for row in labels.itertuples():
         try:
             # Path / name joins the folder and the file into one path (eval/screenshots/captura_01.jpg)
-            card = screenshot_to_card(SCREENSHOTS_DIR / row.filename, model)
+            card, usage = screenshot_to_card(SCREENSHOTS_DIR / row.filename, model)
             #Empty text so every row has the error column
             error = ""
         except Exception as e:
             card = {}
+            usage = {}
             error = str(e)
         print(f"{row.filename}: {card.get('type', 'ERROR')}")
         results.append({"filename": row.filename,
-                        **{f"pred_{k}": v for k, v in card.items()},
+                        **{f"pred_{k}": v for k, v in card.items()}, **usage,
                         "error": error})
     return pd.DataFrame(results)
 
@@ -66,6 +67,8 @@ def summarize(scored):
     by_type = scored.groupby("type")[ok_columns].mean().round(2)
     by_type["n"] = scored.groupby("type").size()
     print(by_type)
+    print(f"Total cost: ${scored['cost_usd'].sum():.4f}")
+    print(f"Cost per screenshot: ${scored['cost_usd'].mean():.5f}")
 
 def main():
     labels = load_labels(LABELS_PATH)

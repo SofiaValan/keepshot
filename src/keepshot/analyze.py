@@ -7,7 +7,7 @@ from io import BytesIO
 
 from PIL import Image
 from dotenv import load_dotenv
-from litellm import completion, AuthenticationError, NotFoundError, RateLimitError, APIConnectionError
+from litellm import completion, AuthenticationError, NotFoundError, RateLimitError, APIConnectionError, completion_cost
 from pydantic import BaseModel, field_validator, ValidationError
 
 # Allowed card types (single source for the prompt and the validation)
@@ -19,7 +19,7 @@ CARD_TYPES = {
     "event": "a single event with a date and a place",
     "ai_prompt": "a text meant to be pasted into an AI",
     "book": "a single book",
-    "article": "a post, comment or text that explains one idea, story or set of steps, including social media posts and papers",
+    "article": "a text whose main content is one argument, opinion, story or explanation written as prose (a post, a comment, a paper); if the main content is a list of items, a template, a prompt, a tool, a product or an opportunity, use that type instead",
     "podcast": "a single podcast episode",
     "tool": "a ready-to-use tool, kit or system (a repo, a Notion template, a pack of agents for an AI, an app)",
     "opportunity": "a single call you can apply to (call for papers, grant, fellowship, volunteering); a list of several opportunities is a list",
@@ -71,8 +71,8 @@ CARD_INSTRUCTION = f"""Extract the card from this screenshot and return it as a 
 - "type": what kind of content it is, one of:
 {chr(10).join(f'  - {name}: {definition}' for name, definition in CARD_TYPES.items())}
 - "title": one line that identifies it
-- "source": the app or website where it was seen, written as its name, not its domain (for example "Notion", not "app.notion.com"). The user saves screenshots from Instagram, LinkedIn, Substack, Notion, Google, Amazon and shop websites, never from Threads or TikTok. You can infer it from the interface; add [?] if you are not sure. If it cannot be known, write "n/a" and do not guess a brand
-- "author": only the name or handle of who published it, nothing else (write the @ only if the handle is shown)
+- "source": the app or website where it was seen, written as its name, not its domain (for example "Notion", not "app.notion.com"). The user saves screenshots from Instagram, LinkedIn, Substack, Notion, Google, Amazon and shop websites, never from Threads or TikTok. You can infer it from the interface; add [?] if you are not sure. If it cannot be known, write "n/a" and do not guess a brand. Never write a browser name (Chrome, Safari) as the source.
+- "author": only the name or handle of the person or account that published it, not the name of a show, book or brand inside the content (write the @ only if the handle is shown)
 - "key_content": the main content, copied literally
 - "tags": a list of 3 to 5 keywords about the topic of the content, not about its format or source
 - "doubtful_fields": a list with the names of the fields that contain [?], or an empty list
@@ -91,7 +91,7 @@ def read_screenshot(path):
 
 
 def extract_card(model, image_data, media_type):
-    """Send a screenshot to the chosen model and return the card as a dict."""
+    """Send a screenshot to the chosen model and return the card and usage as a dict."""
     # Message definition (OpenAI format, which LiteLLM translates for each provider)
     messages = [
         {"role": "system", "content": SYSTEM_PROMPT},
@@ -118,14 +118,21 @@ def extract_card(model, image_data, media_type):
     text = response.choices[0].message.content
     json_text = text[text.find("{"): text.rfind("}") + 1]
 
+    # Collects the tokens and the cost of this call, to measure how much each screenshot costs
+    usage = {
+        "input_tokens": response.usage.prompt_tokens,
+        "output_tokens": response.usage.completion_tokens,
+        "cost_usd": completion_cost(completion_response=response),
+    }
+
     # Validates the JSON text against the card shape and returns a ScreenshotCard
-    return ScreenshotCard.model_validate_json(response.choices[0].message.content)
+    return ScreenshotCard.model_validate_json(json_text), usage
 
 def screenshot_to_card(path, model):
-    """Reads a screenshot and returns its card as a dict."""
+    """Reads a screenshot and returns its card and usage as a dict."""
     image_data, media_type = read_screenshot(path)
-    card = extract_card(model, image_data, media_type)
-    return card.model_dump()
+    card, usage = extract_card(model, image_data, media_type)
+    return card.model_dump(), usage
 
 def error_message(e):
     """Turns a known error into a short message for the user."""
@@ -139,13 +146,13 @@ def main():
     load_dotenv()
 
     # Chooses the model (LiteLLM format: provider/model)
-    model = "gemini/gemini-3.8-flash"
+    model = "anthropic/claude-haiku-5-5"
 
     # Read the screenshot and extract its card
     image_path = Path("eval/screenshots/captura_37.png")
 
     try:
-        card = screenshot_to_card(image_path, model)
+        card, _ = screenshot_to_card(image_path, model)
         # Print the card as readable JSON
         print(json.dumps(card, indent=2, ensure_ascii=False))
 
