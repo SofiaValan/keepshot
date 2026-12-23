@@ -1,0 +1,134 @@
+filename,title,key_content,tags,human_title,human_key_content,human_tags,notes,description,title_reason,title_score,key_content_reason,key_content_score,tags_reason,tags_score,input_tokens,output_tokens,cost_usd,error
+captura_05.png,Books mentioned in video on sales and advertising,"Es gratis.
+
+A continuación, los libros mencionados en el vídeo. 22 libros más rentables que cualquier título o máster universitario (y te lo digo yo que he estudiado unos cuantos):
+
+- *Scientific Advertising*, Claude Hopkins.
+- *My Life in Advertising*, Claude Hopkins.
+- *Breakthrough Advertising*, Eugene Schwartz.
+- *Value-Based Fees*, Alan Weiss.
+- *Million Dollar Consulting Proposals*, Alan Weiss.
+- *Selling to the C-Suite*, Nicholas A. C. Read and Stephen J. Bistritz.
+- *New Sales Simplified*, Mark Weinberg.
+- *Sales Management Simplified*, Mark Weinberg.
+- *The Win Without Pitching Manifesto*, Blair Enns.
+- *Nunca vendas a un extraño*, Ramón Guardia.
+- *Ready, Fire, Aim: Zero to $100 Million in No Time Flat*, Michael Masterson.
+- *SPIN Selling*, Neil Rackham.
+- *The Challenger Sale*, Matthew Dixon
+- *The Natural: How to Effortlessly Attract the Women You Want*, Richard Laruina.
+- *Fanatical Prospecting*, Jeb Blount.
+- *100 Ways to Improve Your Writing*, Gary Provost.
+- *The Boron Letters*, Gary Halbert.
+- *Cold Calling Techniques That Relly Work*, Stephen Schiffman.
+- *Influence: Science and Practice*, Robert Cialdini.
+- *Cashvertising*, Drew E. Whitman.
+- *Match: A Systematic, Sane Process for Hiring the Right Person Every Time*, Dan Erling.
+- *Tele-Sales*, Stephen Sch","sales, advertising, books, consulting, prospecting",0,1,0,"Title: demasiado genérico. Key_content: me sobra el ""Es gratis"". Era parte del hook. Tags: quizá son un pelín genéricas. No sé si lo encontraría…",Lista de libros que valen más un grado,"It tells the user this is a list of books mentioned in a video about sales and advertising, which is the content they wanted.",1,"The intro and all visible books are copied, with only a trivial typo correction (""estudado"" to ""estudiado"").",1,"The tags cover the main topics (books, sales, advertising) and all are true.",1,5286,301,0.013582,
+captura_06.png,Validating Data Models Using AI and Claude Code,"Hey all, if you want to learn how to validate your data models using AI and specifically Claude Code, you've come to the right place 👋
+
+New newsletter dropping tomorrow!","AI, Claude Code, Data Models, Data Validation",0,0,0,"Coge el post de Madison Mae, no el de Juliet",Introducción a Substack,"The card is about Madison Mae's post, not Juliet's Substack introduction that the user wanted to save.",0,It copies a different post and misses all of Juliet's introduction.,0,The tags describe the other post and omit Substack and Juliet's topics.,0,4675,262,0.011969999999999998,
+captura_07.png,Pivot process compared to job searching in a new area,"siento que todo este proceso de PIVOT es como cuando buscas un trabajo en una area nueva. muuucho picar piedra, exponerte, escribir a personas que no conoces, buscar opciones de voluntariado en organizaciones etc...","career pivot, job search, volunteering, networking, AI ethics",0,0,1,"Title: a mí me interesa el contenido de los recursos mostrados en la lista, no que esté pivotando la autora de sector. Key_content: Solo coge el texto del principio, que no es lo que a mí me interesa.","Lista de oportunidades de voluntariado y programas de ética de IA: AIEI, AI Survival Club, Winter School de UNICRI, voluntariado AI Summit Barcelona y Green Digital Fellowship",The title only reflects the intro comparison about pivoting and omits the AI ethics opportunities and programs the user wanted.,0,It copies only the intro text and misses the names of the organizations and programs shown in the email screenshots.,0,"The tags are true and include the main topics of AI ethics, volunteering and career pivot.",1,4765,155,0.01108,
+captura_12.png,Playbook for acquiring signups by replying to public posts instead of cold email,"Cold email got us zero customers.
+
+Replying to strangers' posts instead is now 21% of our signups.
+
+When every founder can generate 10,000 ""personalized"" emails a day, personalization is essentially worthless.
+
+Your prospect's inbox is full of messages that mention their company name and their latest funding round and still say nothing.
+
+Meanwhile there are buyers somewhere else. They are on Reddit asking ""what do you use for X"". They are on Hacker News complaining that their current tool doubled its prices. They are on X describing the problem your product solves, in public, to nobody in particular.
+
+The playbook to run:
+1. Track the conversations, not just your brand but also competitor names and category terms.
+2. Answer the question first, and say who you are. No second accounts, no manufactured mentions.
+3. Don't mention your product or brand every time.
+4. The founder replies.
+
+Not counted in the 21%: signups from AI assistants, whose recommendations are heavily built on the same UGC.
+
+It doesn't scale like a sequence does but it reaches people when they are actually thinking about the problem.","customer acquisition, social listening, lead generation, outbound marketing",1,1,1,,Post sobre conseguir clientes respondiendo en redes en vez de con cold email,The title clearly says it is a playbook for getting signups by replying to public posts instead of sending cold email.,1,"The full post body is copied literally, including the figures and all four playbook steps.",1,"The tags cover the main topic of customer acquisition and lead generation, and all are reasonably true of the post.",1,5025,294,0.01299,
+captura_16.png,The Second Brain Behind My LinkedIn,"The memory folder is the important layer. Every fix you make gets saved, so the next post starts smarter (and you correct it less).
+
+Together they're my AI OS for LinkedIn.
+
+Repost ♻ to help someone in your network.","AI operating system, LinkedIn content, Second brain, Claude, Productivity",0,0,1,Title: es el título literal. Key_content: Falta todo el contenido de la imagen. Tags: son correctas.,Sistema de carpetas para Claude como segundo cerebro para LinkedIn,"The headline says the content is a ""second brain"" system used for LinkedIn, which identifies the post well enough, although Claude and the folders could be added.",1,"It copies only the closing lines of the post and omits the infographic with the six folders, their files and what each one does, which is the main content.",0,"The tags are true and cover the main topics of a second brain, Claude and LinkedIn content.",1,4722,348,0.012924,
+captura_22.png,La Chaqueta Trucker Original,La Chaqueta Trucker Original,"denim jacket, women's fashion, trucker jacket, clothing",1,1,1,,Chaqueta Trucker Original de Levi's,"It names the product but omits the brand Levi's, which is clearly visible in the logo and URL.",0,"It copies the product name literally but leaves out the Levi's brand, which the user would need to find the jacket again.",0,"The tags are true and cover the main topic, a women's denim trucker jacket, although adding Levi's would improve them.",1,4636,380,0.013072,
+captura_28.png,Pantalón Matheo,"PANTALÓN MATHEO
+135 €
+Si dudas o te encuentras entre dos tallas, elige la más grande. De lo contrario, elige tu talla habitual.
+TOPO CLARO
+34
+AÑADIR A LA CESTA","fashion, trousers, clothing, women's wear, online shopping",1,1,1,,Pantalón Matheo de la marca Sezane en topo claro y cuerpo entero,"The title names the exact product shown, Pantalón Matheo, and no brand is visible in the screenshot to include.",1,"It copies the product name, price, sizing advice, colour and size literally, with only a harmless button label extra.",1,The tags are all true and cover the main topic of women's trousers and clothing.,1,4721,239,0.011831999999999999,
+captura_33.png,Kelley Huebner LinkedIn post on getting noticed by startup founders,"I'm begging you:
+
+- pick 10 startups that raised a seed round in the last 6 months
+- sign up and use each product like a real customer for one day
+- write down every spot where you got stuck or confused
+- pick the 3 worst ones and record a 2 min loom showing how you'd fix them
+- send it to the founder on Linkedin or X with one line: ""used [product] today, here's what i'd fix first""
+
+Man I'm telling you this has more chances to get noticed than sending random cold DMs to founders.","startups, product feedback, cold outreach, founders, career advice",1,1,1,Title: sobra el autor.,Cómo encontrar clientes en LinkedIn,"It identifies the post and its specific topic, getting noticed by startup founders.",1,The full post text is copied literally with nothing important missing.,1,The tags are all true and cover the main topic of reaching out to startup founders.,1,4809,233,0.011948,
+captura_38.png,AI and the Loss of Human Purpose,AI is stealing purpose from people's lives.,"artificial intelligence, human purpose, technology impact, existential dread",1,1,1,,Comentarios a un reel sobre IA y propósito del ser humano,"The title conveys the screenshot's specific theme, AI taking away human purpose, as discussed in the reel's comments.",1,"Only the first comment is copied, leaving out the other visible comments about grief and the disempowerment of humanity.",0,The tags cover the main topic of AI and human purpose and none are false.,1,4645,275,0.01204,
+captura_40.png,Victoria Yang LinkedIn post: seeking podcast appearances,"I'd love to be on a few podcasts in the next few weeks / quarter!
+
+I lead New Bets at Clay, where we incubate new revenue engines for Clay's next phase of growth. Before that, I worked on our PE partnership motion, built a zero-to-one international VAT (tax compliance & payments) product at Numeral while wearing lots of startup hats, and did GTM and product transformation work at McKinsey & Company.
+
+I love to talk about:
+- Incubating new revenue engines inside a scaling, AI-native company
+- Displacing entrenched incumbents
+- AI-native GTM: rebuilding sales and marketing workflows with agents
+- Building a zero-to-one product in a niche, regulated market
+- Going from consultant to operator and player-coach
+- What I learned from consulting that helps me now with large enterprise sales
+- Building a new podcast like a product
+- Building a tech career as an immigrant, from China to San Francisco to New York
+& anything else from my background you think might fit your pod.","podcast guest appearance, revenue growth, AI-native GTM, consulting to operator, startup career",1,1,1,Title: sobra el autor. Tags: 4 de 5 son temas secundarios,Post anunciando la búsqueda de podcast para el próximo quarter,"It identifies the author and that the post is seeking podcast appearances, which is exactly what the screenshot is about.",1,"The whole post body is copied literally and completely, including the list of topics.",1,The tags cover the main topic of podcast guesting plus true themes from the post.,1,4994,169,0.011678000000000001,
+captura_43.png,Scandi bob hairstyle image search results,"Scandi bob': el corte de... (HOLA)
+✨ INSPIRACIÓN PARA... (Instagram)
+The Scandi Bob Haircut... (Glamour UK)
+Chips: Layered, Short, Fine hair, Wa","bob haircut, scandi bob, short hair, hairstyles, fine hair",1,0,1,Title: sobra 'search results'. ,Inspiración de corte de pelo: scandi bob (búsqueda en Google Imágenes),It clearly says the screenshot shows image search results for the Scandi bob hairstyle.,1,"The visible captions and sources are copied literally, and the filter chips are a harmless extra, though the photos themselves cannot be captured as text.",1,"The tags cover the main topic, scandi bob and haircut, and all are true.",1,4732,155,0.011014,
+captura_46.png,Get that startup job in Paris,"Huscarl (YC)
+AI-native actuary helping corporates make smarter insurance decisions
+- Member of Technical Staff (€60–90K)
+https://www.ycombinator.com/companies/huscarl/jobs
+
+Leadbay (YC)
+AI that finds and qualifies B2B leads
+- Forward Deployed Engineer, France (€50–70K)
+- Backend Engineer (new grads ok)
+- Chief of Staff Intern (incl. growing their Instagram & TikTok!)
+https://www.ycombinator.com/companies/leadbay/jobs
+
+Ooak Data (YC)
+Turns company data into training data for AI
+- Founding Marketing Lead (€50–80K)
+- 1st Product Manager (€70–90K)
+- Operations Manager, Data & AI","startup jobs, Paris, Y Combinator, AI, job openings",0,1,1,"title: demasiado general, vale para otras capturas de la misma serie; tags: genéricas, faltan los nombres de las startups",Lista de startups contratando ahora mismo,"The page headline clearly says on its own that this is about startup jobs in Paris, which matches the listed openings.",1,"All visible companies, descriptions, roles, salaries and links are copied faithfully and completely.",1,"The tags cover startup jobs, Paris, YC and AI, and all are true.",1,4905,234,0.01215,
+captura_51.png,Get That Startup Job in Paris,"“Is there anything that makes you hesitate?” is the most important one. It lets you address doubts while you’re still in the room.
+
+Why these roles?
+
+Notice the pattern? “Founding.” “First.” “Lead.”
+
+The hottest roles right now are first-of-function jobs at freshly funded startups. You’re not joining a machine, you’re building one. That’s where careers compound fastest 📈","career advice, startup jobs, job interview, early stage startups",0,1,1,"title: demasiado general, vale para otras capturas de la misma serie",Keywords para encontrar más startups de ese estilo,"The title copies the guide's general headline and doesn't say that this screenshot is about the ""Founding/First/Lead"" role keywords at freshly funded startups.",0,"It copies literally the role keywords and their explanation, leaving out only the secondary follow and social links.",1,All tags are true and cover the main topic of startup jobs at early-stage companies.,1,4759,551,0.015028,
+captura_52.png,Comment on probability and repeated attempts,"A 1% chance doesn't necessarily mean you'll succeed on your 100th attempt, even after failing 99 times. There's a reason it's called probability, not certainty. Repeated attempts may increase your cumulative chances, but they never guarantee an outcome. Life is full of uncertainty, and any given event can be influenced by countless other events and variables, both directly and indirectly. 🙌","probability, uncertainty, repeated attempts, chance, persistence",1,1,1,"title: algo vago, dice el tema pero no la idea principal; sobra ""Comment on""",Comentario sobre los intentos y los fracasos desde el punto de vista matemático,"The title says it is a comment about probability and repeated attempts, which identifies the content the user wanted.",1,"The main comment is copied literally and completely, and the reply is secondary.",1,The tags cover probability and repeated attempts and are all true of the screenshot.,1,4762,135,0.010874,
+captura_55.png,Stop Posting on LinkedIn Until You've Watched These 6 Videos,"Stop posting on LinkedIn until you’ve watched these 6 videos
+
+1. Treat Social Media Like a Video Game and Get Rich
+https://youtu.be/risKXUGkKUA?si=D8gCwYQ0TAnRfA7
+
+2. Become a One-of-One Creative in a World Full of Copycats
+https://youtu.be/oNvCXgsQUZI?si=DcPA0AWxXTHJ90N
+
+3. How to Replace Doomscrolling with Creative Writing
+https://youtu.be/Appgq4OY_go?si=KKqeoimQbThFs45j
+
+4. If I Started a Personal Brand in 2026, I'd Do This - Alex Hormozi
+https://youtu.be/SCi464zfAUM?si=KYAo0i1aCE4ZdEcn
+
+5. The Psychology of Building a Brand Everyone Loves
+https://youtu.be/6V4y0AX69h4?si=MPevLAwggbgBrghn
+
+6. The Formula to Make ANY Personal Brand Blow Up
+https://youtu.be/3We6G9-UkLo?si=IRP3Do3GK1pxd-HZ","personal branding, content creation, social media strategy, video recommendations",1,1,1,"tags: sobra ""video recommendations"", es formato y no tema",Lista de 6 vídeos que ver antes de postear en LinkedIn,The headline says by itself that this is a list of 6 videos to watch before posting on LinkedIn.,1,"The headline and all six video titles with their links are copied, and nothing important is missing.",1,"The tags are all true and cover the main topics of personal branding, content creation and video recommendations, although a LinkedIn tag would help.",1,5075,389,0.01404,
