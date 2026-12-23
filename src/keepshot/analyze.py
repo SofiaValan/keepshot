@@ -89,24 +89,8 @@ def read_screenshot(path):
     image_data = base64.standard_b64encode(buffer.getvalue()).decode("utf-8")
     return image_data, "image/jpeg"
 
-
-def extract_card(model, image_data, media_type):
-    """Send a screenshot to the chosen model and return the card and usage as a dict."""
-    # Message definition (OpenAI format, which LiteLLM translates for each provider)
-    messages = [
-        {"role": "system", "content": SYSTEM_PROMPT},
-        {
-            "role": "user",
-            "content": [
-                {
-                    "type": "image_url",
-                    "image_url": {"url": f"data:{media_type};base64,{image_data}"},
-                },
-                {"type": "text", "text": CARD_INSTRUCTION},
-            ],
-        },
-    ]
-
+def call_model(model, messages):
+    """Sends the messages to the model and returns its JSON answer as text, and the usage as a dict."""
     # Calls the model
     response = completion(
         model=model,
@@ -124,7 +108,28 @@ def extract_card(model, image_data, media_type):
         "output_tokens": response.usage.completion_tokens,
         "cost_usd": completion_cost(completion_response=response),
     }
+    return json_text, usage
 
+def extract_card(model, image_data, media_type):
+    """Sends a screenshot to the chosen model and returns its card (a ScreenshotCard) and the usage as a dict."""
+    # Message definition (OpenAI format, which LiteLLM translates for each provider)
+    messages = [
+        {"role": "system", "content": SYSTEM_PROMPT},
+        {
+            "role": "user",
+            "content": [
+                {
+                    "type": "image_url",
+                    "image_url": {"url": f"data:{media_type};base64,{image_data}"},
+                },
+                {"type": "text", "text": CARD_INSTRUCTION},
+            ],
+        },
+    ]
+
+    # Calls the model and gets its JSON answer and the usage
+    json_text, usage = call_model(model, messages)
+    
     # Validates the JSON text against the card shape and returns a ScreenshotCard
     return ScreenshotCard.model_validate_json(json_text), usage
 

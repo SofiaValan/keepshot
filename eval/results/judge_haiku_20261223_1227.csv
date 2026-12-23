@@ -1,0 +1,695 @@
+filename,description,title,key_content,tags,title_reason,title_score,key_content_reason,key_content_score,tags_reason,tags_score,input_tokens,output_tokens,cost_usd,error
+captura_01.jpg,Cartel de perro perdido de la calle,Lost dog poster for Channell,"SE HA PERDIDO MI PERRA
+SE LLAMA CHANNELL
+Raza: Pastor Belga Malinois
+Color: Marrón con máscara negra
+Tamaño: Mediano-Grande
+Rasgos: Orejas grandes y erguidas
+Si la has visto o tienes alguna información, por favor, contacta conmigo.
+LLAMA AL 667 982 613","['lost pet', 'missing dog', 'Belgian Malinois', 'animal rescue']","It identifies the image as a lost dog poster and names the dog, Channell.",1,"It copies the poster's text literally, including the name, description, contact request and phone number.",1,"The tags cover the main topic of a missing dog and its breed, and none is meaningfully false.",1,5597,213,0.013323999999999999,
+captura_02.jpg,Comparación TUR vs Octopus en Claude,Octopus vs TUR 2 electricity bill comparison,"Aquí tienes la factura de Octopus línea a línea frente a lo que habrías pagado con la TUR 2 por el mismo consumo (56 días, 1.578 kWh):
+
+Concepto | Octopus | TUR 2 | Diferencia
+Término fijo | 21,47 € | 15,04 € | -6,43 €
+· peajes fijos (regulados) | 10,83 € | 10,83 € | 0
+· lo que se queda la compañía | 10,64 € | 4,21 € | -6,43 €
+Término variable | 121,51 € | 79,58 € | -41,93 €
+· peaje variable (regulado) | 20,79 € | 20,79 € | 0
+· energía + margen | 100,72 € (0,064 €/kWh) | 58,79 € (0,037 €/kWh) | -41,93 €
+Alquiler contador + tasas | 1,54 € | 1,54 € | 0
+Impuesto hidrocarburos | 3,69 € | 3,69 € | 0
+IVA 21% | 31,12 € | 20,97 € | -10,15 €
+Total | 179,33 € | ~120,82 € | -58,51 €
+
+Dónde está la diferencia:
+
+• El 72% del ahorro está en el precio del gas en sí. Octopus te cobra la energía con su margen a 0,064 €/kWh, y en la TUR sale a unos 0,037 €/kWh. Es casi el doble, y como multiplica todo tu consumo, es lo que más pesa.","['electricity bill', 'energy tariffs', 'Octopus Energy', 'TUR 2', 'cost comparison']","The title calls it an electricity bill, but the screenshot shows a gas bill (hydrocarbon tax, gas price).",0,"The intro, the full table and the explanation of the difference are copied faithfully.",1,"The tag 'electricity bill' is false and the main topic, gas, is missing.",0,6008,248,0.014495999999999998,
+captura_03.png,7 prompts para monetizar tus skills,"7 AI prompts to find hidden skills, income options and a 90 day plan","I gave it my background and ran these 7 prompts:
+
+1. Find my hidden skills
+“Based on my career history below, identify the 10 most valuable skills I am underestimating. Explain why they are valuable, who would pay for them, and how AI could help me use them.”
+
+2. Find income options
+“Based on my experience, suggest 10 realistic ways I could earn extra income on the side. Include startup cost, time commitment, difficulty, and earning potential for each.”
+
+3. Monetise my experience
+“Act as a business strategist. Based on my work history, identify services, consulting offers, digital products, or freelance work I could create using skills I already have.”
+
+4. Find my highest leverage move
+“If you had to help me increase my income as fast as possible using only my current skills, what would you focus on first and why?”
+
+5. Show me what pays more
+“Based on my experience, identify roles, industries, or opportunities that would pay significantly more than my current position, and explain what makes me qualified.”
+
+6. Build a low time side project
+“Using my skills and background, suggest 5 AI assisted services I could offer that take less than 5 hours a week to start.”
+
+7. Build my 90 day plan
+“If my goal was more financial security over the next 90 days, build a step by step plan based on my background, schedule, and experience.”
+
+The point is not that AI hands you money. It reads your own history back to you without the blind spots, and shows you options you already have.","['career', 'side income', 'AI prompts', 'skills', 'financial planning']","The title clearly says these are 7 AI prompts about finding skills and income options and building a 90 day plan, which matches the screenshot.",1,"All seven prompts with their headings, the intro and the closing point are copied literally, leaving out only the follow/save lines.",1,"The tags cover AI prompts, side income, career and skills, and all are true to the content.",1,5124,213,0.012378,
+captura_04.png,Paper Your Brain on ChatGPT (MIT),Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task,"Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task△ Nataliya Kosmyna (MIT Media Lab, Cambridge, MA), Eugene Hauptmann (MIT, Cambridge, MA), Ye Tong Yuan (Wellesley College, Wellesley, MA), Jessica Situ (MIT, Cambridge, MA), Xian-Hao Liao (Mass. College of Art and Design (MassArt), Boston, MA), Ashly Vivian Beresnitzky (MIT, Cambridge, MA), Iris Braunstein (MIT, Cambridge, MA), Pattie Maes (MIT Media Lab, Cambridge, MA). Figure 1. The dynamic Direct Transfer Function (dDTF) EEG analysis of Alpha Band for groups: LLM, Search Engine, Brain-only, including p-values to show significance from moderately significant (*) to highly significant (***).","['AI', 'ChatGPT', 'cognitive debt', 'education', 'neuroscience']","The title is the paper's full name, which says by itself what the content is and matches what the user wanted.",1,"The paper's title, authors, affiliations and figure caption are copied faithfully, and only minor text such as 'United States' and the story overlay is left out.",1,"The tags cover the main topic (ChatGPT, AI, cognitive debt, neuroscience, essay writing in education) and all are true.",1,5017,179,0.011824,
+captura_05.png,Lista de libros que valen más un grado,Books mentioned in video on sales and advertising,"Es gratis.
+
+A continuación, los libros mencionados en el vídeo. 22 libros más rentables que cualquier título o máster universitario (y te lo digo yo que he estudiado unos cuantos):
+
+- *Scientific Advertising*, Claude Hopkins.
+- *My Life in Advertising*, Claude Hopkins.
+- *Breakthrough Advertising*, Eugene Schwartz.
+- *Value-Based Fees*, Alan Weiss.
+- *Million Dollar Consulting Proposals*, Alan Weiss.
+- *Selling to the C-Suite*, Nicholas A. C. Read and Stephen J. Bistritz.
+- *New Sales Simplified*, Mark Weinberg.
+- *Sales Management Simplified*, Mark Weinberg.
+- *The Win Without Pitching Manifesto*, Blair Enns.
+- *Nunca vendas a un extraño*, Ramón Guardia.
+- *Ready, Fire, Aim: Zero to $100 Million in No Time Flat*, Michael Masterson.
+- *SPIN Selling*, Neil Rackham.
+- *The Challenger Sale*, Matthew Dixon
+- *The Natural: How to Effortlessly Attract the Women You Want*, Richard Laruina.
+- *Fanatical Prospecting*, Jeb Blount.
+- *100 Ways to Improve Your Writing*, Gary Provost.
+- *The Boron Letters*, Gary Halbert.
+- *Cold Calling Techniques That Relly Work*, Stephen Schiffman.
+- *Influence: Science and Practice*, Robert Cialdini.
+- *Cashvertising*, Drew E. Whitman.
+- *Match: A Systematic, Sane Process for Hiring the Right Person Every Time*, Dan Erling.
+- *Tele-Sales*, Stephen Sch","['sales', 'advertising', 'books', 'consulting', 'prospecting']","The title says this is a list of books from a video about sales and advertising, which identifies the content well enough.",1,"The intro and the full visible book list with authors are copied, with only a trivial typo correction.",1,"The tags cover the main topics (books, sales, advertising) and all are true.",1,5296,290,0.013491999999999999,
+captura_06.png,Introducción a Substack,Juliet's Substack introduction post on AI ethics and public-interest technology,"Hi. I'm new to @Substack and looking to connect with people interested in:
+• AI ethics & governance
+• Public-interest technology
+• Institutions and democracy
+• The future we're designing together
+Also happy to nerd out over clever AI solutions now and then.","['AI ethics', 'AI governance', 'public-interest technology', 'democracy', 'networking']",The title identifies Juliet's Substack introduction post and its main interests.,1,The text of Juliet's post is copied literally and completely.,1,"All tags are true and cover the post's interests and its networking purpose, although a Substack or introduction tag would help.",1,4729,248,0.011938,
+captura_07.png,"Lista de oportunidades de voluntariado y programas de ética de IA: AIEI, AI Survival Club, Winter School de UNICRI, voluntariado AI Summit Barcelona y Green Digital Fellowship",Pivot process compared to job searching in a new area,"siento que todo este proceso de PIVOT es como cuando buscas un trabajo en una area nueva. muuucho picar piedra, exponerte, escribir a personas que no conoces, buscar opciones de voluntariado en organizaciones etc...","['career pivot', 'job search', 'volunteering', 'networking', 'AI ethics']",The title describes only the author's reflection on pivoting and omits the AI ethics volunteering and program opportunities the user wanted.,0,"Only the headline text was copied, leaving out AIEI, AI Survival Club, the UNICRI Winter School, AI Summit Barcelona volunteering and the Green Digital Fellowship.",0,"The tags are true and include AI ethics and volunteering, so the card could be found by searching for them.",1,4775,301,0.01256,
+captura_08.png,"Libro Truth Addict: How to ask questions, test ideas an get answers in a data-driven world","Truth Addict: How to Ask Questions, Test Ideas, and Get Answers in a Data-Driven World","truth addict
+How to Ask Questions, Test Ideas, and Get Answers in a Data-Driven World
+JOHN V. KANE
+Foreword by CHARLES WHEELAN","['data literacy', 'critical thinking', 'evidence', 'statistics', 'research methods']","The title gives the book's full title and subtitle exactly as shown on the cover, so the content is immediately clear.",1,"It copies the cover's title, subtitle, author and foreword credit literally, which covers the book the user wanted.",1,"The tags fit the book's topic of asking questions, testing ideas and evidence in a data-driven world, and none are false, although a generic 'book' tag would help.",1,4739,178,0.011258,
+captura_09.png,Pantalón vaquero largo de algodón orgánico sin elastano,Reformation Cary High Rise Slouchy Wide Leg Jeans,Cary High Rise Slouchy Wide Leg Jeans [?],"['denim', 'wide leg jeans', 'high rise', ""women's fashion"", 'sustainable fashion']","It names the brand and the specific jeans model, which is faintly legible behind the add to bag button.",1,"The product name, the main text identifying the item, is copied correctly, with only a minor uncertainty marker added.",1,The tags cover the main topic of high-rise wide-leg denim jeans and none are false.,1,4685,378,0.01315,
+captura_10.png,Libro Think Like an Artist: Build like a scientist,"Think Like an Artist, Build Like a Scientist",THINK LIKE AN ARTIST BUILD LIKE A SCIENTIST DR. KEYUR MEHTA,"['creativity', 'scientific thinking', 'innovation', 'mindset', 'self-development']","The title is the book's full title as shown on the cover, which clearly identifies what the screenshot contains.",1,"It copies the book title and author literally, which is what the user needs to find the book again.",1,"The tags cover the themes of creativity, science and self-development truthfully, although a 'book' tag would have improved them, and the main topic of the artist and scientist mindset is findable.",1,4683,170,0.011066,
+captura_11.png,Cápsulas para crecimiento del pelo Anacaps de Ducray,Ducray Anacaps and hair care products recommendation caption,"Por eso, para mejorar la calidad y el diámetro del [?] cabello, es clave acompañarlo de activos específicos ✨ 👇
+
+💊 Las cápsulas Anacaps de Ducray aportan aminoácidos azufrados, biotina, hierro y vitaminas del grupo B, fundamentales para la síntesis de queratina y el crecimiento capilar 💪
+
+🧴 El champú Anaphase+ de Ducray contiene nicotinato de tocoferol y activos estimulantes que ayudan a preparar el cuero cabelludo y potenciar la acción del minoxidil ⚡
+
+🫧 Y la mascarilla Fino de Shiseido, rica en lípidos y agentes reparadores, ayuda a disminuir la fricción, evitar tirones y prevenir la rotura del cabello fino y sensibilizado ✨ 🪄
+
+🛒 Lo tienes todo en Farmacia Francia
+
+💬 Escribe FINO y te envío los enlaces directos 📩","['hair loss', 'hair care', 'hair supplements', 'scalp treatment', 'haircare routine']","It names Ducray Anacaps and says it is a hair care product recommendation, so the user would recognize the screenshot.",1,"The visible caption, including the full Anacaps paragraph, is copied literally, with only a negligible ""[?]"" mark at the cut-off line.",1,"The tags cover hair loss, hair care and supplements, which are all true and searchable.",1,5015,362,0.013649999999999999,
+captura_12.png,Post sobre conseguir clientes respondiendo en redes en vez de con cold email,Cold email got us zero customers: replying to strangers' posts instead,"Cold email got us zero customers.
+
+Replying to strangers' posts instead is now 21% of our signups.
+
+When every founder can generate 10,000 ""personalized"" emails a day, personalization is essentially worthless.
+
+Your prospect's inbox is full of messages that mention their company name and their latest funding round and still say nothing.
+
+Meanwhile there are buyers somewhere else. They are on Reddit asking ""what do you use for X"". They are on Hacker News complaining that their current tool doubled its prices. They are on X describing the problem your product solves, in public, to nobody in particular.
+
+The playbook to run:
+1. Track the conversations, not just your brand but also competitor names and category terms.
+2. Answer the question first, and say who you are. No second accounts, no manufactured mentions.
+3. Don't mention your product or brand every time.
+4. The founder replies.
+
+Not counted in the 21%: signups from AI assistants, whose recommendations are heavily built on the same UGC.
+
+It doesn't scale like a sequence does but it reaches people when they are actually thinking about the problem.","['cold email', 'customer acquisition', 'social listening', 'startup growth', 'B2B marketing']","The title states that cold email failed and that replying to strangers' posts replaced it, which identifies this post clearly.",1,The full post body is copied literally and completely.,1,"The tags cover cold email, customer acquisition and social listening, and all of them fit the post.",1,5037,134,0.011414,
+captura_13.png,Libro Conversation para conectar mejor con las personas,Conversation: How to Connect with Anyone & Make Every Interaction Count,"CONVERSATION
+How to Connect with Anyone & Make Every Interaction Count
+VANESSA VAN EDWARDS
+BESTSELLING AUTHOR OF CAPTIVATE AND CUES
+""Vanessa has a remarkable ability to take the science of human behavior and turn it into practical advice you can use. Conversation will help you build stronger relationships, one","['communication', 'conversation skills', 'relationships', 'social psychology', 'human behavior']","The title gives the book's name and subtitle, so the user knows exactly what the screenshot contains.",1,"It copies the book's title, subtitle, author and the visible endorsement literally, leaving out only interface buttons.",1,"The tags cover the main topic of conversation and communication, and all are accurate.",1,4779,148,0.011038,
+captura_14.png,"Pack de agentes, skills y prompts de Claude para cold email ",The Complete Claude Cold Email Department,"The Complete Claude
+Cold Email Department
+A complete system to find, reach and book meetings with prospects using Claude.
+
+I. Market & ICP Mapping (Part I)
+01 TAM Mapper: Size your total addressable market
+02 ICP Tier Builder: Split prospects into ICP-1, 2 and 3
+03 Whale Finder: Find accounts by archetype and attributes
+04 Case Study Miner: Pull who your competitors feature
+
+II. List Building & Verification (Part II)
+05 Lookalike Builder: Find companies like your best customers
+06 Tech Stack Enricher: See which tools each domain runs on
+07 Comment Scraper: Filter lead magnet commenters to the qualified
+08 Email Verifier: Clean every email before it goes out
+
+III. Inbox Infrastructure (Part III)
+09 Inbox Math Calculator: Work out domains and inboxes from volume
+10 Domain Planner: Plan secondary domains, three inboxes each
+11 Warmup Scheduler: Run the 14-day warmup
+12 Placement Tracker: Track real inbox placement
+
+IV. Offer & Insight Reports (Part IV)
+13 Insight Report Builder: Build the report that earns the reply
+14 Gated Preview Writer: Show the top findings, keep the rest
+15 Revenue Positioner: Position the offer around revenue
+16 Offer Auditor: Audit your offer like a revenue operator
+
+V. Sequences & Copy (Part V)
+17 First Email Writer: Write the email that asks for a yes
+18 First Line Writer: Write openers that don't sound AI-generated
+19 Variation Generator: Generate 100+ variations to test
+20 Follow-Up Writer: Restart threads that went quiet
+
+VI. Replies & Booked Calls (Part VI)
+21 Reply Sorter: Sort replies into yes, no and maybe
+22 Report Responder: Send the report, two times and a calendar link
+23 Pre-Call Texter: Text before the call to stop no-shows
+24 BANT Qualifier: Check budget, authority, need and timing
+
+COMMENT COLD","['cold email', 'Claude', 'AI agents', 'outreach', 'lead generation']","The headline says by itself that this is a complete Claude system for cold email, which is what the user wanted.",1,"The infographic's six parts and 24 tools are copied faithfully along with the headline and call to action, and the omitted folder tree is secondary.",1,"The tags cover the main topics (cold email, Claude, AI agents) and all of them are true.",1,5399,163,0.012428,
+captura_15.png,Jersey Alexa de la marca Sezane,JERSEY ALEXA,"JERSEY ALEXA
+105 €
+Elige tu talla habitual.
+MARINO
+XXS
+AÑADIR A LA CESTA","['knitwear', ""women's fashion"", 'black sweater', 'crochet trim', 'clothing']","The title names the product and its type (a jersey called Alexa), and the brand is not visible in the screenshot.",1,"The product name, price, sizing note, color and size are copied literally, with only a harmless button label added.",1,"The tag 'black sweater' is false, since the screenshot shows the selected color is Marino (navy).",0,4686,441,0.013782,
+captura_16.png,Sistema de carpetas para Claude como segundo cerebro para LinkedIn,The Second Brain Behind My LinkedIn,"The memory folder is the important layer. Every fix you make gets saved, so the next post starts smarter (and you correct it less).
+
+Together they're my AI OS for LinkedIn.
+
+Repost ♻ to help someone in your network.","['AI operating system', 'LinkedIn content', 'Second brain', 'Claude', 'Productivity']","The headline says this is a second-brain system behind a LinkedIn presence, which identifies the content well enough, although Claude and folders could be added.",1,"It copies only the closing lines of the post and omits the infographic with the six folders, their files and explanations, which is the main content.",0,"The tags are all true and cover the main topics of second brain, Claude and LinkedIn content.",1,4732,331,0.012774,
+captura_17.png,Cárdigan gaspard de la marca Sezane en color beige claro. Detalle cintura,CÁRDIGAN GASPARD,"CÁRDIGAN GASPARD
+100 €
+Si dudas entre dos tallas, elige la más pequeña. Si no, elige tu talla habitual.
+BEIGE JASPEADO CLARO
+XXS","['fashion', 'knitwear', 'cardigan', 'clothing', 'online shopping']","It names the exact product, a cardigan called Gaspard, and no brand is visible in the screenshot to include.",1,"It copies the product name, price, sizing advice, color and selected size literally, with nothing important missing.",1,"The tags are all true and include the main topic, cardigan, so the card is easy to find.",1,4728,308,0.012535999999999999,
+captura_18.png,Cárdigan gaspard de la marca Sezane en color beige claro y cuerpo entero,Cárdigan Gaspard,"CÁRDIGAN GASPARD
+100 €
+Si dudas entre dos tallas, elige la más pequeña. Si no, elige tu talla habitual.
+BEIGE JASPEADO CLARO
+XXS","['fashion', 'knitwear', 'cardigan', 'clothing', 'online shopping']","It names the exact product shown, a Gaspard cardigan, and no brand is visible in the screenshot to include.",1,"The product name, price, sizing advice, color and selected size are all copied literally.",1,"The tags include the main item, cardigan, along with related generic terms that are all true.",1,4725,298,0.01243,
+captura_19.png,Cárdigan gaspard de la marca Sezane en color rosa claro y cuerpo entero,CÁRDIGAN GASPARD,"CÁRDIGAN GASPARD
+100 €
+Si dudas entre dos tallas, elige la más pequeña. Si no, elige tu talla habitual.
+ROSA PÁLIDO
+XXS","['fashion', 'knitwear', 'cardigan', 'clothing', ""women's wear""]","The title names the product as the Gaspard cardigan, and no brand is visible in the screenshot to include.",1,"It copies the product name, price, sizing advice, color and selected size literally, leaving out only interface elements.",1,"The main topic, a cardigan, is tagged and all the tags are true.",1,4726,339,0.012842000000000001,
+captura_20.png,Cárdigan gaspard de la marca Sezane en color rosa claro. Detalle cintura,CÁRDIGAN GASPARD,"CÁRDIGAN GASPARD
+100 €
+Si dudas entre dos tallas, elige la más pequeña. Si no, elige tu talla habitual.
+ROSA PÁLIDO
+XXS","['knitwear', 'cardigan', 'fashion', 'clothing']","It names the exact product shown, and no brand is visible in the screenshot to include.",1,"It literally copies the product name, price, sizing note, color and size.",1,"The tags are all true and include the main item, cardigan.",1,4717,237,0.011804,
+captura_21.png,Cárdigan gaspard de la marca Sezane en color salvia,CÁRDIGAN GASPARD,"CÁRDIGAN GASPARD
+100 €
+Si dudas entre dos tallas, elige la más pequeña. Si no, elige tu talla habitual.
+SALVIA
+XXS","['knitwear', 'cardigan', ""women's fashion"", 'clothing sizes']","The title names the specific product, and the Sezane brand is not visible in the screenshot, so it cannot be required.",1,"It literally copies the product name, price, sizing advice, selected colour and size, with nothing important missing.",1,"The tags cover the main topic (cardigan, knitwear, women's fashion) and none are false.",1,4708,303,0.012445999999999999,
+captura_22.png,Chaqueta Trucker Original de Levi's,La Chaqueta Trucker Original,La Chaqueta Trucker Original,"['denim jacket', ""women's fashion"", 'trucker jacket', 'clothing']","It names the product but omits the Levi's brand, which is clearly visible in the logo and URL.",0,"The product name is copied correctly, but the brand Levi's, needed to find the jacket again, is missing.",0,"The tags cover the main topic, a denim trucker jacket, and all of them are true.",1,4645,344,0.01273,
+captura_23.png,Post anunciando búsqueda de trabajo en remoto,Bethelhem Ejigu announces new career direction as remote part-time Customer Success Associate,"I'm happy to announce that
+
+I'm officially taking my career in a new direction
+
+I'm taking my customer service experience and passion for helping customers into a remote, part-time Customer Success Associate role.
+
+Here's the catch
+
+I have a full-time job from 8 AM to 5 PM Ethiopia time GMT+3, so I'm looking for a team operating in a different time zone.
+
+A paid opportunity would be amazing. But I'm also open to structured internship that helps me grow.
+
+I'm 100% committed to learning and putting in the work. Your support is the missing piece.
+
+Know someone who might need me on their team? Or someone who knows someone? 😄
+
+Please share this post and help it find its way to the right person.
+
+#CustomerSuccess #RemoteWork #OpenToWork #Parttime","['customer success', 'remote work', 'job search', 'part-time work', 'career change']","It reads as if she is announcing a new position as Customer Success Associate, when the post says she is looking for such a role.",0,The whole post text and hashtags are copied literally.,1,The tags are true and cover the job search for a remote part-time customer success role.,1,4932,208,0.011944,
+captura_24.png,Episodio #833 de The Tim Ferriss Show con Jack Canfield,"Tim Ferriss Show #833: Jack Canfield, Selling 600+ Million Books, Success Principles, and How He Made The 4-Hour Workweek Happen","#833: Jack Canfield — Selling 600+ Million Books, Success Principles, and How He Made The 4-Hour Workweek Happen
+The Tim Ferriss Show
+29 Oct 2025
+Jack Canfield is the coauthor of more than two hundred books,","['podcast', 'personal development', 'self-help', 'entrepreneurship', 'book publishing']","It names the show, episode number, guest and topics, so the user knows exactly which episode was captured.",1,"It literally copies the episode title, show, date and visible description line, which is the content the user wanted.",1,"The tags include podcast and the episode's themes of success, self-help and book selling, and none is false.",1,4785,146,0.01103,
+captura_25.png,Post anunciando que quiere conocer a otros founders en early-stage,Founders and VCs: what would make an introduction worth your time?,"Founders and VCs: what would make an introduction worth your time?
+
+I'd like to use this thread to surface smaller startups and investors whose interests actually overlap.
+
+If you're building, leave:
+• What you're building and who it helps
+• Your stage
+• The specific connection you're looking for
+If you're investing, share:
+• Your sector and stage focus
+• Geography
+• One problem you'd particularly like to see a founder solve
+
+A company or profile link is welcome. Keep confidential details out.
+
+I'm particularly interested in fintech, B2B software and businesses solving overlooked operational problems—but curious to see what else people are working on.
+
+Specific beats impressive here. ""Helping independent clinics collect unpaid invoices"" gives someone much more to work with than ""transforming healthcare.""
+
+The aim is to find a few conversations with a clear reason to happen. Any introduction should be something both people want.
+
+What are you building—or looking to back?","['startups', 'venture capital', 'fundraising', 'networking', 'fintech']",The headline itself shows the post is about founders and VCs and what makes an introduction between them worthwhile.,1,"The body is copied in full, but the author's name (Ahan Saluja) is missing, and the user needs it to find the thread and connect with the person.",0,"The tags are true and cover the main topics of startups, venture capital and networking.",1,4976,545,0.015401999999999999,
+captura_26.png,Plantilla para escribir cold messages por LinkedIn más efectivos,The 6 steps: a DM conversation that moves a lead to a call,"THE 6 STEPS
+
+TODAY
+
+Jane Doe · 10:15 AM: Wild idea, but are you editing your videos in-house right now, or is someone doing it for you?
+Part 1 · skip the greeting / start with the reason
+Part 2 · one easy question / about their situation
+
+John · 10:41 AM: In-house. I edit them myself on weekends haha
+
+Jane Doe · 10:44 AM: Where do you want your videos to be a year from now?
+Part 3 · what they want / and what's stopping them
+
+John · 11:02 AM: Posting 3 a week instead of whenever I find time
+
+Jane Doe · 11:03 AM: What's stopping you from getting there right now?
+
+John · 11:20 AM: Editing. One video takes me about 4 hours
+
+Jane Doe · 11:26 AM: Makes sense. One thing that usually helps with editing time: record all your videos in one sitting, then cut them from one template with the same intro, captions and outro. Most of the 4 hours goes into decisions you only have to make once. Happy to show you how it'd look for Loopwise if you want?
+Part 4 · help them first / the important part
+
+John · 11:40 AM: Yes please, that would help a lot
+
+Jane Doe · 11:42 AM: Oh, I know exactly what you mean. I just had a client with the same problem (editing every video himself on weekends). We set up one template for all his videos, and he went from 1 video a week to 3.
+Part 5 · a short client story
+
+John · 11:58 AM: That's exactly where I want to be
+
+Jane Doe · 12:01 PM: From what you said about editing, I think a short call would help. I'd show you the template I'd set up for Loopwise, and you'd leave with a plan for 3 videos a week. It's 20 minutes with me, and if it's not a fit, I'll tell you. Does that sound useful?
+Part 6 · suggest a shor[?] / ""if it's not a fit, I'll tell you""
+
+John · 12:10 PM: Sure, sounds good
+
+Jane Doe · 12:11 PM: Does Tuesday at 2[?] ... you?
+...fer two times / calendar link","['direct messaging', 'sales conversation', 'video editing', 'lead qualification']","The title says this is a six-step DM conversation that leads a prospect to a call, which identifies the screenshot's content.",1,"The conversation and the step annotations are copied faithfully, with the parts hidden by the overlay marked rather than invented.",1,"The tags cover the main topic of sales direct messaging and are all true, with video editing being the subject of the example conversation.",1,5411,360,0.014422,
+captura_27.png,"Comentario con 3 programas para founders: 500 Eurasia, Freshmango y Founder Institute Agentic AI accelerator",Accelerator and program recommendations for founders in the CEE region,"I would add these:
+🔥 500 Eurasia (was in their program and they are great; runs in Georgia, but geographically is open to select countries across CEE region).
+🔥 Freshmango with their AI based curriculum (Lithuanian and remote first; open globally).
+🔥 Founder Institute Agentic AI accelerator (running across many cities in Europe and across the world).","['accelerators', 'startup programs', 'founders', 'CEE region', 'AI education']","The title says these are accelerator and program recommendations for founders, with the CEE relevance stated in the screenshot, so the user would recognise the content.",1,The comment with all three programs and their details is copied literally and completely.,1,"The tags cover the main topic of accelerators and startup programs for founders, and 'AI education' is reasonably supported by the AI-based curriculum and AI accelerator.",1,4792,178,0.011363999999999999,
+captura_28.png,Pantalón Matheo de la marca Sezane en topo claro y cuerpo entero,Pantalón Matheo,"PANTALÓN MATHEO
+135 €
+Si dudas o te encuentras entre dos tallas, elige la más grande. De lo contrario, elige tu talla habitual.
+TOPO CLARO
+34
+AÑADIR A LA CESTA","['fashion', 'trousers', 'clothing', ""women's wear"", 'online shopping']","It names the exact product shown, and no brand is visible in the screenshot that should have been included.",1,"It literally copies the product name, price, sizing advice, colour and size, with only a harmless button label extra.",1,"The tags are true and include the main topic, trousers, along with fashion and shopping terms.",1,4732,264,0.012104,
+captura_29.png,Pantalón Matheo de la marca Sezane en topo claro. Detalle cintura,Pantalón Matheo,"PANTALÓN MATHEO
+135 €
+Si dudas o te encuentras entre dos tallas, elige la más grande. De lo contrario, elige tu talla habitual.
+TOPO CLARO
+34
+AÑADIR A LA CESTA","['trousers', 'womenswear', 'fashion', 'clothing']","It names the product and its type, and no brand is visible in the screenshot to include.",1,"It copies the product name, price, sizing advice, color and size literally, with only a harmless button label extra.",1,"The tags are all true and cover the main topic, trousers and fashion.",1,4724,280,0.012248,
+captura_30.png,Infografía de las etapas de financiación de una startup (pre-seed a series D),How Startup Funding Works,"HOW STARTUP FUNDING WORKS
+PRE-SEED | SEED | SERIES A | SERIES B | SERIES C | SERIES D
+WHAT IT IS: Early funding to validate the idea and build the initial product. | Funding to build the product, find early users and prove traction. | Growth capital to scale the product and acquire more customers. | Capital to accelerate growth and expand operations. | Capital to scale rapidly, enter new markets or make major acquisitions. | Later-stage capital for large-scale expansion or pre-IPO prep.
+TYPICAL CHECK SIZE: $10K – $500K | $500K – $5M | $3M – $15M | $10M – $30M | $30M – $100M | $50M – $200M+
+TYPICAL VALUATION: $1M – $5M | $5M – $20M | $15M – $50M | $30M – $150M | $100M – $400M | $200M – $1B+
+KEY FOCUS: Validate idea; Build MVP; Early feedback; Founder survival | Build product; Find PMF; First users; Early traction metrics | Scale user acquisition; Optimize unit economics; Build team & processes | Drive revenue growth; Expand team & operations; Improve margins | Enter new markets; Strategic acquisitions; Strengthen brand | Large-scale expansion [?]; Prepare for IPO or exit [?]; Investor liquidity [?]
+TYPICAL INVESTORS: Founders; Friends & Family; Angel Investors; Pre-seed Funds | Angel Investors; Seed Funds; Accelerators; Crowdfunding | Venture Capital Firms; Angel Syndicates | Venture Capital Firms; Growth Equity Investors | Late-Stage VCs; Growth Equity; Hedge Funds | Late-Stage VCs; Private Equity [?]; Sovereign Funds [?]
+WHAT YOU NEED AT THIS STAGE: Strong idea, passionate team, initial prototype | Product built, early users, traction starting | Proven traction, repeatable acquisition, revenue growth | Strong revenue growth, solid unit economics, scalable ops | Market leadership potential, expansion plan | Sustainable scale [?], path to profitability or IPO
+Sources: Y Combinator, Sequoia Capital, a16z, PitchBook and public data from 500+ startups.
+Note: Numbers may vary, not always exact.","['startup funding', 'venture capital', 'fundraising stages', 'startup investors', 'startup valuation']",The headline by itself says the content is an explanation of how startup funding works.,1,"The table is copied faithfully with all stages, rows, sources and note, and the [?] marks on partly covered text are only a minor blemish.",1,The tags are all true and cover the main topic of startup funding stages.,1,5476,304,0.013992000000000001,
+captura_31.png,Lista de aceleradoras de Europa,European startup accelerators and founder programs (items 2-10),"mentorship and a global network.
+
+2 UnternehmerTUM | @unternehmertum_munich 🇩🇪
+📍 Munich
+Leading startup hub for tech and deeptech founders, connecting them with experts, industry partners and investors.
+
+3 STATION F – Founders Program | @joinstationf 🇫🇷
+📍 Paris
+One of Europe's largest startup campuses, offering workspace, mentorship and a vibrant founder community.
+
+4 Antler Continental Europe | @antlerglobal 🇪🇺
+📍 Multiple European locations
+Day-zero program helping founders build startups from scratch, with potential funding of up to €500K.
+
+5 Entrepreneurs First | @join_ef 🇬🇧
+📍 London, Bangalore & San Francisco
+Talent-first program offering co-founder matching and up to $250K in investment.
+
+6 Techstars London | @techstars 🇬🇧
+📍 London
+Three-month accelerator offering investment, mentorship and access to a global network.
+
+7 Seedcamp | @seedcamp 🇬🇧
+📍 London / Europe-wide
+Early-stage investor providing capital and access to an extensive founder and investor network.
+
+8 Startup Wise Guys | @startupwiseguys 🇪🇪
+📍 Tallinn & other European cities
+B2B accelerator offering investment, hands-on mentorship and investor connections.
+
+9 Project Europe 🇪🇺
+📍 Europe-wide
+Backing founders under 25 with €200K for 6.66% equity and access to experienced entrepreneurs.
+
+10 Founders Factory | @foundersfactory 🇬🇧
+📍 London
+Accelerator and venture builder offering hands-on support and access to corporate partners.","['startups', 'accelerators', 'founders', 'Europe', 'venture capital']","The title clearly says this is a list of European startup accelerators and founder programs, with the visible item range.",1,"All items 2-10 are copied faithfully with names, handles, locations and descriptions, plus the visible tail of item 1.",1,"The tags cover the main topic (accelerators, startups, Europe) and all are true.",1,5263,155,0.012076,
+captura_32.png,Plantilla de post para LinkedIn estilo conversacional,CEO objection dialogue template,"CEO: [a belief your buyer actually holds]
+You: [push back on it]
+CEO: [their objection]
+
+You: [why it's wrong, and what to do instead]
+
+CEO: What do you mean?","['sales', 'objection handling', 'dialogue script', 'buyer beliefs', 'LinkedIn posts']","The title omits that this is a LinkedIn post template, so it reads like a sales script for handling a CEO's objections.",0,"The whole conversational template is copied literally, with nothing important missing or invented.",1,"The main topic is covered by 'LinkedIn posts' and 'dialogue script', and the other tags reasonably fit the template's buyer-objection structure.",1,4717,437,0.013804,
+captura_33.png,Cómo encontrar clientes en LinkedIn,Kelley Huebner LinkedIn post on getting noticed by startup founders,"I'm begging you:
+
+- pick 10 startups that raised a seed round in the last 6 months
+- sign up and use each product like a real customer for one day
+- write down every spot where you got stuck or confused
+- pick the 3 worst ones and record a 2 min loom showing how you'd fix them
+- send it to the founder on Linkedin or X with one line: ""used [product] today, here's what i'd fix first""
+
+Man I'm telling you this has more chances to get noticed than sending random cold DMs to founders.","['startups', 'product feedback', 'cold outreach', 'founders', 'career advice']","The title identifies the author and the specific subject, getting noticed by startup founders.",1,The whole post is copied literally with all steps and the closing remark.,1,The tags are all true and cover the main topic of reaching out to startup founders.,1,4819,214,0.011777999999999999,
+captura_34.png,Pasos para que te inviten a dar charlas en conferencias sin experiencia,7-step plan to get invited to speak at conferences in 2027 with zero speaking experience,"1. Pick three topics I’d happily talk about for 30 minutes. Not generic motivation. Actual expertise, experiences and opinions.
+2. Start speaking in smaller rooms. Internal company events, community groups, webinars and university panels. Everybody wants the big stage, but the small ones build your evidence.
+3. Create my own speaking footage. I’d record a short video sharing an opinion or teaching something useful. No professional stage required.
+4. Make my LinkedIn scream “BOOK ME”. A strong headline, speaker bio, clear topics and an email address people can actually find.
+5. Research 20 conferences in my industry. Find their speaker application pages, programme teams and previous panel topics. I’d pitch relevant ideas, not just ask to speak.
+6. Build relationships with event organisers. Follow their work, attend their events and introduce myself BEFORE asking for an opportunity.
+7. Collect proof from every opportunity. Photos, clips, [?]","['public speaking', 'conferences', 'career development', 'personal branding', 'networking']","It clearly says this is a plan to get invited to speak at conferences with no experience, although the count of 7 only reflects the visible steps since the list is cut off.",1,"All visible steps are copied literally, including the truncated seventh one, and only the overlay headline, already captured by the title, is left out.",1,The tags are all true and cover the main topic of public speaking at conferences.,1,4984,503,0.014998000000000001,
+captura_35.png,Top 12 aceleradoras para startups en Europa,Top 12 startup accelerators for European founders to apply to in 2026,"— FOR EUROPEAN FOUNDERS · TERMS AS OF NOV 2026
+12 accelerators worth applying to
+What you get on day one, and what it costs you
+1. Y Combinator $500k: $125k for 7% + $375k SAFE
+2. a16z speedrun $1M: $500k for 10% + $500k later
+3. South Park Commons $1M: $400k for 7% + $600k later
+4. Neo $750k: Uncapped SAFE, no price set
+5. Entrepreneur First $250k: $125k for 8% + $125k SAFE
+6. Project Europe €200k: For 6.66%, founders up to 25
+7. EWOR €500k: €110k at €1.5M cap + €390k SAFE
+8. Antler €500k: €100k for 8.5% + €100k note, +€300k later
+9. Seedcamp $350k–1M: A first-check fund
+10. Techstars $220k: $20k for 5% + $200k SAFE
+11. Bethnal Green Ventures £60k: For 7%, tech for good
+12. Google for Startups 0% equity: Mentoring and credits","['startup accelerators', 'European startups', 'founders', 'venture capital', 'startup funding']",The title says exactly what the post contains: 12 accelerators for European founders to apply to in 2026.,1,"All 12 accelerators with their amounts and terms, plus the heading and date of the terms, are copied accurately.",1,The tags cover the main topic of startup accelerators for European founders and are all true.,1,5035,172,0.011789999999999998,
+captura_36.png,Prompt para poder saber cómo está tu LinkedIn Credibility Score,LinkedIn Inferred Credibility Scores analysis prompt,"Drop the file into your AI of choice and paste this:
+
+""Analyze my LinkedIn Inferred Credibility Scores. Group the topics into broader categories, rank them by average score (out of 4), pull out my highest specific Knowledge areas, and show me any weird outlier scores at the bottom.""
+
+Why now: as of December, LinkedIn's download stops including your connections' email addresses, companies and job titles. Grab it while everything's still in there.
+
+LinkedIn already wrote down what you're known for. Go see if you agree.
+
+Save this for when the email lands.","['LinkedIn', 'AI prompt', 'data export', 'credibility scores', 'personal data']",It clearly says the screenshot contains a prompt for analyzing LinkedIn Inferred Credibility Scores.,1,The visible caption with the prompt and its context is copied literally and completely.,1,"The tags cover LinkedIn, the AI prompt and the credibility scores, and all are true.",1,4855,149,0.0112,
+captura_37.png,Top 12 aceleradoras para startups en Europa,Top 12 Startup Accelerators for European Founders to Apply to,"Top 12 Startup Accelerators for European Founders to Apply to
+1. Y Combinator | $500k: $125k for 7% + $375k uncapped MFN SAFE
+2. a16z speedrun | Up to $1M: $500k for 10% + $500k in your next round
+3. South Park Commons | $1M: $400k for 7% + $600k guaranteed in your next round
+4. Neo | $750k uncapped SAFE, priced at your next round
+5. Entrepreneurs First | Up to $250k: $125k for 8% + $125k uncapped MFN SAFE if you move to SF
+6. Project Europe | €200k for 6.66%, founders 25 or younger
+7. EWOR | €500k: €110k at a €1.5M cap + €390k uncapped SAFE
+8. Antler, Continental Europe | €500k: €100k for 8.5% + €100k uncapped note upfront, plus up to €300k in your next round
+9. Seedcamp | First check usually $350k to $1M
+10. Techstars | $220k: $20k for 5% + $200k uncapped MFN SAFE
+11. Bethnal Green Ventures | £60k for 7%, tech for good
+12. Google for Startups Accelerator: Europe & Israel | Equity-free","['startup accelerators', 'European startups', 'founders', 'venture capital', 'fundraising']","The title names the list of 12 startup accelerators for European founders, which says exactly what the screenshot contains.",1,All 12 accelerators and their terms are copied accurately under the heading.,1,The tags cover the main topic of startup accelerators and are all true.,1,5080,135,0.01151,
+captura_38.png,Comentarios a un reel sobre IA y propósito del ser humano,"Video clip on AI, creativity and the human experience","Top overlay text (cut off): ""mathematician, [?] your PhD student""
+Subtitle: ""the things that make me""
+Bottom caption: ""AI CREATIVITY AND THE HUMAN EXPERIENCE""","['AI', 'creativity', 'mathematics', 'human experience', 'video']","The title describes the video's caption and ignores the comments about AI taking away human purpose, which are what the user wanted.",0,It copies only the video overlay text and omits all the visible comments.,0,"The tags include the main topic, AI, along with human experience and mathematics, and all are true of the screenshot.",1,4720,292,0.01236,
+captura_39.png,17 startups que consiguieron founding en noviembre y están contratando,"17 European startups that raised in November and are hiring, ranked by open roles","🇪🇺 17 european startups that raised in november and are hiring right now, ranked by open roles:
+
+1. Mistral AI (France 🇫🇷): €100M added to its Series D, 269 roles
+2. Genesis AI (France 🇫🇷): $500M Series A, 67 roles
+3. VÆRIDION (Germany 🇩🇪): €30M Series A, 60 roles
+4. UFORCE (UK 🇬🇧): $700M Series A, 52 roles
+5. Trustly (Sweden 🇸🇪): $60M, 43 roles
+6. Isomorphic Labs (UK 🇬🇧): $5B Series C, 37 roles
+7. SE3 (Germany 🇩🇪): $30M Series A, 32 roles
+8. Optics11 (Netherlands 🇳🇱): €50M, 28 roles
+9. Pliant (Germany 🇩🇪): $80M Series C, 28 roles
+10. Nebuly (Italy 🇮🇹): $21M Series A, 16 roles
+11. Starforge (Germany 🇩🇪): €6.6M pre-seed, 11 roles
+12. coprod Inc. (Switzerland 🇨🇭): €5.45M pre-seed, 11 roles
+13. SPARETECH (Germany 🇩🇪): $20M Series B, 9 roles
+14. Orakl Oncology (France 🇫🇷): $34M Series A, 9 roles
+15. Remanence (France 🇫🇷): $30M seed, 8 roles
+16. Agon (UK 🇬🇧): $70M Series A, 5 roles
+17. ancep (UK 🇬🇧): $8.5M, 5 roles
+
+690 open roles. 273 of them remote.
+
+what they're hiring for:
+→ engineering and data/ai: 335, about half
+→ sales: 63
+→ marketing: 25
+
+25 marketing roles across 17 startups that just raised. i'm","['European startups', 'startup funding', 'hiring', 'open roles', 'venture capital']","The title states exactly what the post contains: 17 European startups that raised in November and are hiring, ranked by open roles.",1,"The visible post is copied literally and completely, including the full list, totals and hiring breakdown.",1,"The tags cover the main topics of European startups, funding and hiring, and all are true.",1,5339,188,0.012558,
+captura_40.png,Post anunciando la búsqueda de podcast para el próximo quarter,Victoria Yang LinkedIn post: seeking podcast appearances,"I'd love to be on a few podcasts in the next few weeks / quarter!
+
+I lead New Bets at Clay, where we incubate new revenue engines for Clay's next phase of growth. Before that, I worked on our PE partnership motion, built a zero-to-one international VAT (tax compliance & payments) product at Numeral while wearing lots of startup hats, and did GTM and product transformation work at McKinsey & Company.
+
+I love to talk about:
+- Incubating new revenue engines inside a scaling, AI-native company
+- Displacing entrenched incumbents
+- AI-native GTM: rebuilding sales and marketing workflows with agents
+- Building a zero-to-one product in a niche, regulated market
+- Going from consultant to operator and player-coach
+- What I learned from consulting that helps me now with large enterprise sales
+- Building a new podcast like a product
+- Building a tech career as an immigrant, from China to San Francisco to New York
+& anything else from my background you think might fit your pod.","['podcast guest appearance', 'revenue growth', 'AI-native GTM', 'consulting to operator', 'startup career']","It names the author and states that she is seeking podcast appearances, which is exactly what the post is about.",1,The full post text is copied literally with nothing important missing.,1,"The tags cover the main topic of podcast guesting and the listed talking points, and all are true.",1,5004,133,0.011337999999999999,
+captura_41.png,Post anunciando la búsqueda de podcast para el próximo quarter,"LinkedIn post seeking founders, specialists or non-fiction authors for podcast interviews","Estoy buscando fundadores, especialistas o autores de no ficción que quieran compartir su historia de manera más cercana.
+
+La propuesta es salir en 2 podcasts al mes. Son 24 entrevistas en 2027, con tu web en la descripción de cada una. Así te conocen a ti y a tu proyecto de forma más cercana, y además puedes reutilizar cada entrevista en tus redes.
+
+Nosotras buscamos los podcasts de tu temática, reservamos las entrevistas y te pasamos la fecha. Tú sólo tienes que llegar y hablar. Llevamos 5 años haciéndolo, con más de 200 clientes.
+
+Si te has reconocido, comenta 2027 o escríbeme por privado y te envío información.
+
+Un abrazo 🥥","['podcast interviews', 'personal branding', 'guest appearances', 'thought leadership', 'LinkedIn marketing']","The title says this is a LinkedIn post looking for founders, specialists and non-fiction authors for podcast interviews, which identifies the content.",1,"The post body is copied completely, but the author's name (Paloma del Castil... / Crece Tu Coco) is missing, so the user couldn't tell whom to message or where to comment.",0,"The tags cover the main topic of podcast interviews and guest appearances, and the related marketing tags are accurate.",1,4949,461,0.014508,
+captura_42.png,Libro Rejection Proof,Rejection Proof: How I Beat Fear and Became Invincible (English Edition),"Rejection Proof: How I Beat Fear and Became Invincible (English Edition). Rating 4.6 (2,163). Cover text: REJECTION PROOF. How to Beat Fear and Become Invincible. JIA JIANG. 'A compelling and inspiring book' Professor Dan Ariely, bestselling author of Predictably Irrational","['fear', 'rejection', 'self-improvement', 'resilience']","The title gives the book's full name and subtitle as shown on the Amazon listing, so the content is immediately clear.",1,"It copies the listing title, rating and cover text literally, including the author name and endorsement.",1,"The tags cover the main topics of rejection, fear and self-improvement, and all are true.",1,4753,148,0.010986,
+captura_43.png,Inspiración de corte de pelo: scandi bob (búsqueda en Google Imágenes),Scandi bob hairstyle image search results,"Scandi bob': el corte de... (HOLA)
+✨ INSPIRACIÓN PARA... (Instagram)
+The Scandi Bob Haircut... (Glamour UK)
+Chips: Layered, Short, Fine hair, Wa","['bob haircut', 'scandi bob', 'short hair', 'hairstyles', 'fine hair']",It clearly says the screenshot shows image search results for the scandi bob haircut.,1,"What matters is the hairstyle photos, and the text only lists truncated captions and filter chips without capturing the looks.",0,"The tags cover the main topic, scandi bob, and are all consistent with the screenshot.",1,4742,267,0.012154,
+captura_44.png,"Call for papers de la revista TELOS 130, ""Panóptico digital"" (Fundación Telefónica)",Call for Papers TELOS 130: 'Panóptico digital',"El universo digital está lleno de preguntas que todavía necesitan respuestas. 💻
+
+¿Qué valor tienen nuestros datos? ¿Qué libertades estamos cediendo? ¿Es posible imaginar otras formas de relacionarnos con la tecnología?
+
+La nueva convocatoria de Call for Papers para TELOS 130 invita a investigadores, profesionales y pensadores a aportar sus ideas a 'Panóptico digital'.
+
+Una oportunidad para compartir conocimiento, abrir nuevas perspectivas y pensar juntos el futuro de nuestra vida digital.
+
+📩 ¿Te sumas? Envía tu propuesta a revistatelos@fundaciontelefonica.com
+
+Más información en el enlace de nuestra biografía.","['digital privacy', 'personal data', 'technology ethics', 'digital society', 'call for papers']","It names the call for papers, the issue TELOS 130 and its theme 'Panóptico digital', all visible in the screenshot.",1,"The full caption is copied literally, including the submission email; the image's website is a minor omission since the caption points to more information.",1,"The tags cover the call for papers and the digital society and data themes, and all are true.",1,4946,159,0.011482,
+captura_45.png,Lista de startups contratando ahora mismo,Get that startup job in Paris,"Get that startup job in Paris
+Step 1: Pick your startup
+🚀 Mistral AI
+Europe’s frontier AI lab, HQ in Paris
+• Enterprise Account Executive
+• Applied AI Engineers
+• Talent Acquisition, Early Careers
+👉 https://mistral.ai/careers
+⚖️ Legora
+Legal AI scale-up that just opened its Paris office
+• Engagement Manager SMB
+• Legal Engineer
+👉 https://legora.com/careers
+🛒 Omnea
+AI-native procurement platform used by big global companies
+• GM / VP Sales, France (build their French business from scratch)
+👉 https://jobs.ashbyhq.com/omnea
+🛡️ Huscarl (YC)","['startup jobs', 'Paris', 'career opportunities', 'AI companies', 'job search']",The headline clearly says by itself that the content is about getting a startup job in Paris.,1,"It literally copies all the visible startups, descriptions, roles and links, including the partially shown Huscarl name.",1,"The tags cover startup jobs in Paris and AI companies, and all are accurate.",1,4900,216,0.01196,
+captura_46.png,Lista de startups contratando ahora mismo,Get that startup job in Paris,"Huscarl (YC)
+AI-native actuary helping corporates make smarter insurance decisions
+- Member of Technical Staff (€60–90K)
+https://www.ycombinator.com/companies/huscarl/jobs
+
+Leadbay (YC)
+AI that finds and qualifies B2B leads
+- Forward Deployed Engineer, France (€50–70K)
+- Backend Engineer (new grads ok)
+- Chief of Staff Intern (incl. growing their Instagram & TikTok!)
+https://www.ycombinator.com/companies/leadbay/jobs
+
+Ooak Data (YC)
+Turns company data into training data for AI
+- Founding Marketing Lead (€50–80K)
+- 1st Product Manager (€70–90K)
+- Operations Manager, Data & AI","['startup jobs', 'Paris', 'Y Combinator', 'AI', 'job openings']",The page headline clearly indicates that the content is about startup job openings in Paris.,1,"All three startups, their descriptions, roles, salaries and visible links are copied accurately.",1,"The tags cover startup jobs in Paris, Y Combinator and AI, and all are true.",1,4915,223,0.012060000000000001,
+captura_47.png,Lista de startups contratando ahora mismo,Get that startup job in Paris,"💼 Get that startup job in Paris
+
+💬 COACH (YC)
+AI coach for in-person sales reps
+- Founding Sales Europe (€60–120K)
+- Founding Customer Success
+
+🦾 Hub (YC)
+Real-world training data for AI labs and robotics
+- Machine Learning Engineer
+- Fullstack Engineer
+- Community & Social Media Manager
+
+👉 Ooak Data, COACH & Hub:
+https://www.ycombinator.com/jobs/location/paris
+
+⚽ Sorare
+Fantasy sports unicorn
+- Head of People
+- Head of Design
+- Senior iOS Engineer
+
+👉
+https://www.welcometothejungle.com/en/companies/sorare/jobs","['startups', 'jobs', 'Paris', 'hiring', 'careers']",The page headline clearly says on its own that this is about startup jobs in Paris.,1,"It copies all the companies, descriptions, roles, salary and links literally and completely.",1,The tags are all true and cover the main topic of startup hiring in Paris.,1,4898,190,0.011696,
+captura_48.png,Prompts para contactar a los founders de esas empresas,Get that startup job in Paris: Step 2 Message the founder,"Step 2: Message the founder
+
+Applied? Now send this to the founder or hiring manager on LinkedIn. Fill in the [brackets]:
+
+Hi [Name]! I just applied for the [Role] position at [Company] and wanted to reach out directly.
+
+What caught my attention is [specific thing: a product launch, their recent raise, a post they wrote]. I've been [what you do / relevant experience in one line], and I'd love to help with [specific problem the role solves].
+
+Would you be open to a quick 15-min chat? Happy to share a few ideas I have for [area of the role].
+
+Follow-up (5-7 days later if no reply):
+
+Hi [Name], just bumping this up in case it got buried! Still really excited about [Company] and the [Role] role, even a quick 10 minutes would b","['startup hiring', 'job application', 'LinkedIn outreach', 'cold messaging', 'Paris']","The title says it is the step about messaging the founder to get a startup job in Paris, which identifies the screenshot's content.",1,"The instructions, the full message template and the visible part of the follow-up are copied faithfully.",1,The tags are all true and cover the main topic of contacting founders on LinkedIn for startup jobs.,1,4923,232,0.012166,
+captura_49.png,Prompts para contactar a los founders de esas empresas,Get that startup job in Paris,"Follow-up (5–7 days later if no reply):
+Hi [Name], just bumping this up in case it got buried! Still really excited about [Company] and the [Role] role, even a quick 10 minutes would be great.
+
+Step 3: Stand out in the interview
+Pick 3–4 of these questions to ask:
+THE ROLE
+• What does success look like in this role after 6 months?
+• What's the biggest problem you need this person to solve first?
+
+THE COMPANY
+• What's the one thing that has to go right for [Company] this year?
+• How has the team changed since your last fundraise?
+
+THE FOUNDERS
+• How do you make decisions as a funding team?
+• What kind of person thrives here,","['startup jobs', 'job search', 'interview preparation', 'follow-up message', 'Paris']",It only repeats the page headline and doesn't say that this screenshot holds a follow-up message template and interview questions to ask.,0,"The text is nearly complete but changes ""founding team"" to ""funding team"", which alters the meaning of one of the questions.",0,"The tags are true and cover the main topics of startup job search, follow-up message and interview preparation.",1,4877,409,0.013843999999999999,
+captura_50.png,Prompts para contactar a los founders de esas empresas,Get that startup job in Paris: questions to ask,"Pick 3–4 of these questions to ask:
+
+THE ROLE
+• What does success look like in this role after 6 months?
+• What's the biggest problem you need this person to solve first?
+
+THE COMPANY
+• What's the one thing that has to go right for [Company] this year?
+• How has the team changed since your last fundraise?
+
+THE FOUNDERS
+• How do you make decisions as a founding team?
+• What kind of person thrives here, and who doesn't?
+
+TO CLOSE
+• Is there anything in my background that makes you hesitate?
+• What are the next steps?","['job interview', 'startup hiring', 'career', 'interview questions', 'Paris']","It names the source guide and says these are questions to ask for a startup job, which identifies the content well enough.",1,"All the questions and their section headings are copied faithfully, and only the secondary explanatory note below the list is omitted.",1,"The tags cover the main topic of startup job interview questions, and all are true.",1,4841,384,0.013522,
+captura_51.png,Keywords para encontrar más startups de ese estilo,Get that startup job in Paris,"“Is there anything that makes you hesitate?” is the most important one. It lets you address doubts while you’re still in the room.
+
+Why these roles?
+
+Notice the pattern? “Founding.” “First.” “Lead.”
+
+The hottest roles right now are first-of-function jobs at freshly funded startups. You’re not joining a machine, you’re building one. That’s where careers compound fastest 📈
+
+Want more lists like this?
+
+Follow me for more on careers, startups, and building your personal brand:
+
+📸 Instagram: https://www.instagram.com/nicolegavr_/
+
+💼 LinkedIn: https://www.linkedin.com/in/nicole-gavrijaseva/
+
+🎵 TikTok: https://www.tiktok.com/@nicolegavr","['startup careers', 'job search', 'Paris', 'career growth', 'personal branding']","The page headline says clearly that this is about landing a startup job in Paris, even though it doesn't mention the role keywords.",1,"The body text is copied faithfully, including the role keywords ""Founding"", ""First"" and ""Lead"" and the note on freshly funded startups.",1,The tags are all true and cover the main topic of startup job searching in Paris.,1,4905,445,0.01426,
+captura_52.png,Comentario sobre los intentos y los fracasos desde el punto de vista matemático,Comment on probability and repeated attempts,"A 1% chance doesn't necessarily mean you'll succeed on your 100th attempt, even after failing 99 times. There's a reason it's called probability, not certainty. Repeated attempts may increase your cumulative chances, but they never guarantee an outcome. Life is full of uncertainty, and any given event can be influenced by countless other events and variables, both directly and indirectly. 🙌","['probability', 'uncertainty', 'repeated attempts', 'chance', 'persistence']",The title clearly identifies the saved comment as being about probability and repeated attempts.,1,The main comment is copied literally and completely.,1,"The tags cover the main topic of probability and attempts, and all of them apply to the screenshot.",1,4772,196,0.011504,
+captura_53.png,Lista de hackathones en 2027,Hackathons recommended by Sophie Grimalda,"Barcelona Hackathon (12–14 Feb, €10K+ prize pool, free)
+https://www.barcelonahackathon.com
+AI Hackathon Greece by ACE (19–21 Mar, Athens)
+https://hackathongreece.ai
+CloudFest Hackathon (12–14 Mar, Europa-Park, hotel + food covered). Apply by 10 Jan!
+https://hackathon.cloudfest.com
+START Hack 2027 (17–19 Mar, St. Gallen, CHF 10K). Apply by 28 Feb
+https://www.startglobal.org/start-hack
+Global AI Hackathon by Hack-Nation (27–28 Feb, $30K+, join from your bedroom 🛏️)
+https://hack-nation.ai
+
+Good luck and tell me if you get in!!","['hackathons', 'artificial intelligence', 'prize money', 'competitions', 'Europe']","The title says these are hackathons recommended by Sophie Grimalda, which identifies the content of this screenshot well enough.",1,"All five hackathons with their dates, details and links are copied literally, with nothing important missing.",1,"The tags cover the main topic, hackathons, and the others are true of the listed events.",1,4937,150,0.011373999999999999,
+captura_54.png,"Post de un indie maker que vive como nómada digital gracias a 4 productos pequeños (Remote Nomad Jobs, Freaking Nomads, Illustro AI y maplog)",Luca Mussari post on building products instead of remote job for digital nomad travel,"you don't need a remote job to be a digital nomad
+
+I don't have one
+
+when I left London in 2021, I thought freelance SEO would pay for everything. some months it did, other months the work went quiet and a travel cost landed in the same week
+
+so I started building instead
+
+today 4 small products pay for my travel:
+
+→ Remote Nomad Jobs, the steadiest of the lot
+→ Freaking Nomads, which Irene Wang and I have put a lot of sweat into since day 1
+→ Illustro AI, smaller but growing
+→ maplog, my first mobile app 🧡
+
+(and 8 others never launched)
+
+a remote job is the faster route, honestly. if you want a salary go for it, I even built a job board for that
+
+I chose the slower one
+
+I wrote down what each product gives me and what it costs me in time, link in the comments 👇","['digital nomad', 'indie making', 'freelancing', 'side projects', 'remote work']",It names the author and the specific topic: funding digital nomad travel by building products instead of having a remote job.,1,"The full post text is copied literally, including the four products and the closing note.",1,"The tags cover the main topics (digital nomad, indie making, side projects, remote work) and all are true to the post.",1,4991,145,0.011432,
+captura_55.png,Lista de 6 vídeos que ver antes de postear en LinkedIn,Stop posting on LinkedIn until you've watched these 6 videos,"Stop posting on LinkedIn until you’ve watched these 6 videos
+1. Treat Social Media Like a Video Game and Get Rich
+https://youtu.be/risKXUGkKUA?si=D8gCwYQ0TAnRfA7
+2. Become a One-of-One Creative in a World Full of Copycats
+https://youtu.be/oNvCXgsQUZI?si=DcPA0AWxXTHJ90N
+3. How to Replace Doomscrolling with Creative Writing
+https://youtu.be/Appgq4OY_go?si=KKqeoimQbThFs45j
+4. If I Started a Personal Brand in 2026, I'd Do This - Alex Hormozi
+https://youtu.be/SCi464zfAUM?si=KYAo0i1aCE4ZdEcn
+5. The Psychology of Building a Brand Everyone Loves
+https://youtu.be/6V4y0AX69h4?si=MPevLAwggbgBrghn
+6. The Formula to Make ANY Personal Brand Blow Up
+https://youtu.be/3We6G9-UkLo?si=IRP3Do3GK1pxd-HZ","['personal branding', 'LinkedIn', 'content creation', 'social media growth', 'video resources']","The headline by itself says this is a list of 6 videos to watch before posting on LinkedIn, which is what the user wanted.",1,"The heading, all six video titles and their links are copied literally with nothing important missing.",1,"The tags cover LinkedIn, personal branding, content creation and videos, and all are true.",1,5073,329,0.013436,
+captura_56.png,"Post de un headhunter con 3 estrategias para buscar trabajo: mercado oculto, networking y posicionar LinkedIn",Three job-search strategies prioritized by a headhunter,"Estas son las 3 estrategias que priorizaría:
+
+1 Buscar empresas antes que ofertas de empleo.
+Dejaría de esperar a que las empresas publicasen una vacante.
+-> Identificaría 30 empresas que trabajen en remoto. -> Investigaría su crecimiento, nuevos proyectos y equipos. -> Identificaría posibles necesidades de contratación. -> Contactaría directamente con las personas responsables de esos departamentos.
+Bienvenido al mercado oculto de empleo.
+Una empresa puede necesitar tu perfil profesional sin haber publicado todavía una oferta.
+
+2 Dedicar más tiempo al networking que a enviar candidaturas.
+Mi prioridad sería construir una red de contactos estratégica:
+-> Talent Acquisition Specialists. -> Hiring Managers de mi departamento. -> Profesionales que ocupen el puesto al que aspiro. -> Founders de empresas de mi interés.
+Y no, hacer networking no significa enviar tu CV a desconocidos.
+Significa generar conversaciones, establecer relaciones profesionales y conseguir que las personas adecuadas sepan quién eres y qué puedes aportar.
+
+3 Posicionar mi LinkedIn para que las oportunidades también me encuentren a mí.
+Como headhunter, utilizo LinkedIn para identificar candidatos, incluso cuando estos no han aplicado a ninguna oferta.
+Por eso trabajaría especialmente:
+-> Un titular alineado con mi objetivo profesional. -> Palabras clave que utilizan los recruiters. -> Un perfil orientado a resultados y competencias. -> Visibilidad dentro de mi sector profesional.
+
+De poco sirve tener un perfil extraordinario si nadie consigue encontrarlo.
+La mayoría de profesionales dedica su tiempo a competir por oportunidades que ya están publicadas.
+
+Yo dedicaría gran parte de mi tiempo a generar oportunidades antes de que se publiquen.
+Y seguiría aplicando a vacantes, por supuesto, pero de manera mucho más selectiva.
+Buscar trabajo también requiere una estrategia de [?]","['job search', 'networking', 'LinkedIn', 'recruitment', 'hidden job market']","It clearly says the screenshot holds three job-search strategies from a headhunter, which matches the visible text.",1,"The three strategies and closing advice are copied literally and completely, with only the cut-off last line marked as incomplete.",1,"The tags cover the main topic of job search and its key strategies, and all are true.",1,5453,246,0.013366,
+captura_57.png,Post de un founder sobre lo que aprendió haciendo cold outreach a 40 founders,Mukul Mondal's post on cold email outreach to 40 founders,"I emailed 40 founders and offered them a free listing on my platform.
+Day 1: zero replies.
+Week 1: 5 said yes.
+Today: 8 out of 40.
+Here's what I learned about cold outreach as a solo founder:
+1. Make ""yes"" effortless.
+I created each listing for them in advance. They only had to verify the details and click once.
+2. Plain text beats fancy emails.
+No template, no images. Sent one by one, with one personal line about their product.
+3. Silence on day 1 doesn't mean no.
+3 of the 8 replied after the first week.
+4. A ""yes"" is not the same as ""active"".
+8 founders claimed their listing. None has posted an update yet.
+That's my next problem to solve.
+Distribution is a grind, not a hack.
+Which outreach channel actually worked for you as a founder?
+#buildinpublic #indiehackers #saas","['cold outreach', 'founders', 'distribution', 'startups', 'SaaS']","It names the author and the specific topic, cold email outreach to 40 founders, so the content is clear.",1,"The full post text is copied literally, including the lessons, closing question and hashtags.",1,"The tags cover the main topic, cold outreach to founders, and all of them are true.",1,4968,139,0.011326000000000001,
+captura_58.png,Mapa de startups de Barcelona (ecosistema valorado en 51.800 M€),Barcelona Startups map: Spain's most valuable startup ecosystem,"Barcelona tiene el ecosistema de startups más valioso de España. 🏆
+
+Barcelona Startups
+El ecosistema más valioso de España · 51.800 M€
+
+Mediktor, Socialpoint, Typeform, Wallapop, NeuralTrust, Perk, Factorial, Mailsuite, Qustodio, Heura, Housfy, Preply, Abacum, Paack, Onna, Scytl, ID Finance, Supersonik, Ironhack, Brandtrack, Glovo, Edpuzzle, Banktrack, Sateliot, Adsmurai, Caravelo, Theker, Signaturit, Ukio, Xceed, Amenitiz, SeQura, Kantox, Titan OS, Exoticca, Red Points, Marfeel, Lodgify, Flanks, Enginy, Cooltra, Holded","['startups', 'Barcelona', 'Spain', 'tech ecosystem', 'venture business']",It identifies the image as a map of Barcelona startups and notes the ecosystem's standing as Spain's most valuable.,1,"It copies the post text, the map heading with the 51.800 M€ figure and all the startup names shown on the map.",1,The tags cover the main topic (startups in Barcelona) and are all true.,1,4960,204,0.01196,
