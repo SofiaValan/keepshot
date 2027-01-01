@@ -19,8 +19,8 @@ JUDGE_LABELS_PATH = Path("eval/judge_labels.csv")
 
 # Eval results to score with the judge (prompt v3, one file per model)
 EVAL_RESULTS = {
-    #"haiku": "20261222_1507_anthropic_claude-haiku-5-5.csv",
-    #"gemini": "20261222_1524_gemini_gemini-3.8-flash.csv",
+    "haiku": "20261222_1507_anthropic_claude-haiku-5-5.csv",
+    "gemini": "20261222_1524_gemini_gemini-3.8-flash.csv",
     "reserve": "20270101_1057_anthropic_claude-haiku-5-5.csv"
 }
 
