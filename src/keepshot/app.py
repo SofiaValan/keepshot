@@ -71,4 +71,4 @@ def main():
         example.click(fn=lambda: str(EXAMPLE_PATH), outputs=image)
 
     # Starts the app on a local address (http://127.0.0.1:7860)
-    demo.launch(theme=THEME, css=CSS, head=HEAD)
+    demo.launch(theme=THEME, css=CSS, head=HEAD, allowed_paths=[str(EXAMPLE_PATH)])
