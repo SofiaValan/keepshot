@@ -46,5 +46,5 @@ I labeled 58 of my own screenshots by hand and used them to adjust the prompt. T
 | Cost per screenshot | $0.0009 | $0.0057 | $0.0010 |
 
 - **Model choice:** Haiku is the default. Quality is similar and it costs about 6 times less.
-- **LLM judge:** I only report the fields where the judge agreed with my own scores (14 of 15 cards). Title did not pass that check.
+- **LLM judge:** key_content and tags have no single right answer, so another model (Claude Sonnet) scores them. To check whether I could trust it, I first scored 15 cards by hand: we agreed on 14 of 15 for both fields. For title, we only agreed on 11 of 15, so I left it out of the table.
 - **What fails:** new screenshots score lower. The main causes are content with no type of its own (language practice texts) and reels where the important part is an overlay on the video.
