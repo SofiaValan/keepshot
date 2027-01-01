@@ -1,5 +1,8 @@
 # keepshot
-keepshot turns your phone screenshots into structured cards. Upload a screenshot and it extracts what matters (an address, a recipe, a flight, a product) into a card with a type, a short title, the key text, tags, and whether it's worth keeping. The information is what counts, not the image: once you have the card, the screenshot can go.
+
+**[Try keepshot](https://sofiavalan91-keepshot.hf.space)**
+
+keepshot turns your phone screenshots into structured cards. Upload a screenshot and it extracts what matters into a card with a type, a short title, the source, the author, the key text and tags. The information is what counts, not the image: once you have the card, the screenshot can go.
 
 ## How to run
 
@@ -26,7 +29,7 @@ Requirements: [uv](https://docs.astral.sh/uv/) and an API key from Anthropic and
    uv run keepshot-app
    ```
 
-   Upload a screenshot, pick a model and get the card as JSON.
+   Upload a screenshot, pick a model and get the card.
 
 Models available: `anthropic/claude-haiku-5-5` and `gemini/gemini-3.8-flash` (via LiteLLM).
 
