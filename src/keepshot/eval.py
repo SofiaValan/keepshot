@@ -9,10 +9,12 @@ from keepshot.analyze import read_screenshot, extract_card, screenshot_to_card
 
 # Labels and screenshots with dynamic path
 LABELS_PATH = Path("eval/labels.csv")
+# New screenshots, never used to adjust the prompt
+RESERVE_LABELS_PATH = Path("eval/labels_reserve.csv")
 SCREENSHOTS_DIR = Path("eval/screenshots")
 
 # Model to evaluate (LiteLLM format: provider/model)
-MODEL = "gemini/gemini-3.8-flash"
+MODEL = "anthropic/claude-haiku-5-5"
 
 # Path to store the results from the eval
 RESULTS_DIR = Path("eval/results")
