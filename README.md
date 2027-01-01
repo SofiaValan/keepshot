@@ -31,3 +31,20 @@ Requirements: [uv](https://docs.astral.sh/uv/) and an API key from Anthropic and
 Models available: `anthropic/claude-haiku-5-5` and `gemini/gemini-3.8-flash` (via LiteLLM).
 
 From the terminal, `uv run keepshot` runs the same extraction on the screenshot set in `analyze.py`.
+
+## Evaluation
+
+I labeled 58 of my own screenshots by hand and used them to adjust the prompt. Then I ran the final prompt once on 20 new screenshots it had never seen.
+
+| Field | Haiku, 58 | Gemini, 58 | Haiku, 20 new |
+|---|---|---|---|
+| type | 93% | 90% | 70% |
+| source | 98% | 86% | 95% |
+| author | 93% | 90% | 85% |
+| key_content (LLM judge) | 90% | 91% | not measured |
+| tags (LLM judge) | 97% | 97% | not measured |
+| Cost per screenshot | $0.0009 | $0.0057 | $0.0010 |
+
+- **Model choice:** Haiku is the default. Quality is similar, and it costs about 6 times less.
+- **LLM judge:** I only report the fields where the judge agreed with my own scores (14 of 15 cards). Title did not pass that check.
+- **What fails:** The drop in type on new screenshots comes from content with no type of its own (language practice texts) and from reels where the important part is an overlay on the video.
