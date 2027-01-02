@@ -2,6 +2,7 @@
 import base64
 import json
 import mimetypes
+import time
 from pathlib import Path
 from io import BytesIO
 
@@ -92,11 +93,15 @@ def read_screenshot(path):
 def call_model(model, messages):
     """Sends the messages to the model and returns its JSON answer as text, and the usage as a dict."""
     # Calls the model
+
+    start = time.perf_counter()
     response = completion(
         model=model,
         max_tokens=4000,
         messages=messages,
     )
+
+    latency = time.perf_counter() - start
 
     # Keeps only the JSON object, in case the model adds text before or after it
     text = response.choices[0].message.content
@@ -107,6 +112,7 @@ def call_model(model, messages):
         "input_tokens": response.usage.prompt_tokens,
         "output_tokens": response.usage.completion_tokens,
         "cost_usd": completion_cost(completion_response=response),
+        "latency_s": latency,
     }
     return json_text, usage
 

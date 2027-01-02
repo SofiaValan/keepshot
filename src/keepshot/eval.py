@@ -71,6 +71,8 @@ def summarize(scored):
     print(by_type)
     print(f"Total cost: ${scored['cost_usd'].sum():.4f}")
     print(f"Cost per screenshot: ${scored['cost_usd'].mean():.5f}")
+    print(f"Median latency: {scored['latency_s'].median():.1f} s")
+    print(f"90% of screenshots take less than: {scored['latency_s'].quantile(0.9):.1f} s")
 
 def main():
     labels = load_labels(LABELS_PATH)
