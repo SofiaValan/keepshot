@@ -41,13 +41,16 @@ I labeled 58 of my own screenshots by hand and used them to adjust the prompt. T
 
 | Field | Haiku, 58 | Gemini, 58 | Haiku, 20 new |
 |---|---|---|---|
-| type | 93% | 90% | 70% |
-| source | 98% | 86% | 95% |
-| author | 93% | 90% | 85% |
+| type | 92% | 90% | 70% |
+| source | 97% | 86% | 95% |
+| author | 95% | 91% | 85% |
 | key_content (LLM judge) | 90% | 91% | 75% |
 | tags (LLM judge) | 97% | 97% | 90% |
-| Cost per screenshot | $0.0009 | $0.0057 | $0.0010 |
+| Median time per screenshot | 4.0 s | 7.5 s | not measured |
+| Cost per screenshot (January 2027) | $0.0009 | $0.0099 | $0.0010 |
 
-- **Model choice:** Haiku is the default. Quality is similar and it costs about 6 times less.
+On the 58 screenshots, type, source and author are the average of 3 runs per model. key_content and tags come from one run.
+
+- **Model choice:** Haiku is the default. Quality is similar. However, it costs about 11 times less, and it is almost twice as fast.
 - **LLM judge:** key_content and tags have no single right answer, so another model (Claude Sonnet) scores them. To check whether I could trust it, I first scored 15 cards by hand: we agreed on 14 of 15 for both fields. For title, we only agreed on 11 of 15, so I left it out of the table.
 - **What fails:** new screenshots score lower. The main causes are content with no type of its own (language practice texts) and reels where the important part is an overlay on the video.
