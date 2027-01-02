@@ -58,6 +58,7 @@ footer {{ display: none !important; }}
 
 /* Screenshot: grey rounded outline. Its height follows the window, so the page needs no scroll */
 #shot {{ height: max(260px, calc(100vh - 400px)) !important; border: 2px solid {GREY} !important; border-radius: 28px !important; }}
+#shot.fullscreen {{ height: 100vh !important; border: none !important; border-radius: 0 !important; }}
 #shot .wrap, #shot .wrap * {{ color: {SOFT} !important; }}
 
 /* Card: turquoise rounded outline. Same height always: only the text scrolls, the copy button stays */
