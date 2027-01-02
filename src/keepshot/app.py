@@ -62,7 +62,7 @@ def main():
 
         # Bottom line: cost of the card on the left, links to the code on the right
         with gr.Row(elem_id="bottom"):
-                        cost = gr.Markdown("Each card costs about 1 cent or less")
+            cost = gr.Markdown("Each card costs about 1 cent or less")
             gr.HTML(LINKS)
 
         # When the button is clicked, Gradio calls analyze_screenshot with image and model and shows the results in card and cost
